@@ -43,6 +43,10 @@ Via shields.io ([list of all shields.io badges](https://github.com/bundesverband
 No obligation — close this if you would rather not carry the badge. Suggestions on how to make the badge more useful or more net-positive for maintainers are very welcome.
 ````
 
+For projects of the Green Software Foundation (`if`, `if-carmen`, `carbon-aware-sdk`) the mission sentence is replaced, because they maintain [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software), one of the sources of inspiration for the landscape:
+
+> We know the Green Software Foundation's [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) list and took it as one of our sources of inspiration for the landscape — thank you for maintaining it. The landscape is meant to give an easy to consume, visualised overview of the green software ecosystem.
+
 For member organizations and organizations close to the Bundesverband the introduction is dropped and a simplified template is used: green-coding-solutions, green-kernel, neuland, bluehands, envite-consulting, hitabisgmbh, RETIT. That is 9 of the 70 drafts.
 
 One exception: for `caas-team/GoKubeDownscaler` the badge was already offered in [#80](https://github.com/bundesverband-green-software/landscape/pull/80) and the maintainer agreed to add it, so that issue links the pull request and leaves out the closing "No obligation" line.
