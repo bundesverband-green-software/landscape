@@ -772,6 +772,14 @@ categories:
             extra:
               documentation_url: https://docs.oxygenit.io/
 
+          - item:
+            name: GreenCalculus
+            description: A commercial API and database of emission factors for carbon accounting, covering grid electricity, fuels, travel, freight and digital services, with calculation engines for Scope 1, 2 and 3 inventories. Every value is returned with the source it was read from, its licence and a pinned data version, so a result can be traced and reproduced.
+            homepage_url: https://greencalculus.com/
+            logo: greencalculus.png
+            extra:
+              documentation_url: https://greencalculus.com/methodology/
+
   - name: Data Aggregation
     subcategories:
 
