@@ -1,12 +1,12 @@
 # Add the Green Software Landscape badge to the README
 
-**Repo:** [Green-Software-Foundation/carbon-aware-sdk](https://github.com/Green-Software-Foundation/carbon-aware-sdk) · **Landscape entry:** Carbon Aware SDK · **Sub-category:** Carbon Awareness
+**Repo:** [Green-Software-Foundation/carbon-aware-sdk](https://github.com/Green-Software-Foundation/carbon-aware-sdk) · **Landscape entry:** Carbon Aware SDK · **Sub-category:** Carbon Awareness · **Template:** Green Software Foundation variant
 
 ---
 
 Hi! Carbon Aware SDK is listed in the [Green Software Landscape](https://landscape.bundesverband-green-software.de), a directory of relevant Green Software tools categorized into a landscape. It is run by the [Bundesverband Green Software](https://www.bundesverband-green-software.de/), a German NGO with currently over 30 member companies. The landscape itself is open source: [bundesverband-green-software/landscape](https://github.com/bundesverband-green-software/landscape).
 
-Our mission with the landscape is to provide more transparency and an overview for developers interested in sustainability. We list Carbon Aware SDK because we believe it is a valuable addition to the community. That does not depend on the badge: we will keep listing your tool either way.
+We know the Green Software Foundation's [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) list and took it as one of our sources of inspiration for the landscape — thank you for maintaining it. The landscape is meant to give an easy to consume, visualised overview of the green software ecosystem.
 
 We recently started to provide badges, one per sub-category of the landscape. Carbon Aware SDK would fit **Carbon Awareness**.
 
