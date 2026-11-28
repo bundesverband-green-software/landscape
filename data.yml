@@ -92,14 +92,6 @@ categories:
               documentation_url: https://boavizta.github.io/cloud-scanner/explanations/methodology.html
 
           - item:
-            name: Green Cost Explorer for AWS
-            description: The Green Cost Explorer is a tool by The Green Web Foundation that helps visualize AWS cloud spending alongside carbon emissions data to support more sustainable cloud infrastructure decisions.
-            homepage_url: https://github.com/thegreenwebfoundation/green-cost-explorer
-            repo_url: https://github.com/thegreenwebfoundation/green-cost-explorer
-            logo: green-cost-explorer.png
-            project: "archived"
-
-          - item:
             name: Tailpipe
             description: Tailpipe is a proprietary service that estimates an organization's carbon emissions from cloud computing and AI usage. It combines cloud billing and usage data with third-party data (such as Boavizta) and, for AI, meters tokens and model metadata through an API proxy or SDK to estimate per-token energy and emissions. It also provides recommendations for cost-effective carbon reduction.
             homepage_url: https://tailpipe.ai/
@@ -1179,15 +1171,6 @@ categories:
             logo: cycloid.png
             extra:
               documentation_url: https://www.cycloid.io/blog/cloud-carbon-footprint-a-greenops-finops-approach-to-cloud-waste/
-
-          - item:
-            name: EcoInfra
-            description: ecoinfra is a powerful tool that helps you predict, assess, and reduce the environmental impact of your cloud infrastructure. By integrating your existing or new IaC project you can harness predictive sustainability into your cloud operations.
-            homepage_url: https://eco-infra.com/
-            repo_url: https://github.com/eco-infra/ecoinfra
-            logo: ecoinfra.svg
-            second_path:
-              -  "Infrastructure & Cluster Level / Public Cloud"
 
       - name: Application Profiling
         items:
