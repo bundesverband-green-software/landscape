@@ -968,6 +968,16 @@ categories:
             extra:
               documentation_url: https://doi.org/10.1007/978-3-030-45237-7_8
 
+          - item:
+            name: FreeIPMI
+            description: A GNU tool suite that reads power consumption and other sensor values of a bare-metal machine through IPMI and its DCMI extension, for example with ipmi-dcmi or ipmi-sensors.
+            homepage_url: https://www.gnu.org/software/freeipmi/
+            repo_url: https://savannah.gnu.org/git/?group=freeipmi
+            logo: unofficial/freeipmi.svg
+            license: "GPL-3.0-or-later"
+            extra:
+              documentation_url: https://www.gnu.org/software/freeipmi/documentation.html
+
       - name: Process Metrics Exporter
         items:
 
