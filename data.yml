@@ -419,12 +419,6 @@ categories:
             project: "in-active-use-by-members"
 
           - item:
-            name: DotNet-Counters
-            description: A performance monitoring tool for .NET applications that includes energy consumption metrics.
-            homepage_url: https://learn.microsoft.com/en-us/dotnet/core/diagnostics/dotnet-counters
-            logo: dotnet.svg
-
-          - item:
             name: PyRAPL
             description: A Python toolkit for measuring the energy consumption of Python code using Intel's Running Average Power Limit (RAPL).
             homepage_url: https://github.com/powerapi-ng/pyRAPL
