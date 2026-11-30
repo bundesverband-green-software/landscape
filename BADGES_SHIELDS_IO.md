@@ -24,6 +24,6 @@
 - [![Website Analysis](https://img.shields.io/badge/Green%20Software%20Landscape-Website%20Analysis-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Automation](https://img.shields.io/badge/Green%20Software%20Landscape-Automation-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Cloud Infrastructure](https://img.shields.io/badge/Green%20Software%20Landscape-Cloud%20Infrastructure-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
-- [![Application Profiling](https://img.shields.io/badge/Green%20Software%20Landscape-Application%20Profiling-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
+- [![Application Profiling & Tuning](https://img.shields.io/badge/Green%20Software%20Landscape-Application%20Profiling%20%26%20Tuning-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Carbon Awareness](https://img.shields.io/badge/Green%20Software%20Landscape-Carbon%20Awareness-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Artificial Intelligence](https://img.shields.io/badge/Green%20Software%20Landscape-Artificial%20Intelligence-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)

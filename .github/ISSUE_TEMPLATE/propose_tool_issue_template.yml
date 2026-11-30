@@ -77,7 +77,7 @@ body:
       multiple: true
       options:
         - Optimization / Cloud Infrastructure
-        - Optimization / Application Profiling
+        - Optimization / Application Profiling & Tuning
         - Optimization / Kubernetes
         - Optimization / Carbon Awareness
         - Optimization / Artificial Intelligence

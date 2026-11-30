@@ -1180,7 +1180,7 @@ categories:
             extra:
               documentation_url: https://www.cycloid.io/blog/cloud-carbon-footprint-a-greenops-finops-approach-to-cloud-waste/
 
-      - name: Application Profiling
+      - name: Application Profiling & Tuning
         items:
 
           - item:
