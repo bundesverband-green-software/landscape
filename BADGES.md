@@ -24,6 +24,6 @@
 - [![Website Analysis](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/website-analysis.svg)](https://landscape.bundesverband-green-software.de)
 - [![Automation](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/automation.svg)](https://landscape.bundesverband-green-software.de)
 - [![Cloud Infrastructure](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/cloud-infrastructure.svg)](https://landscape.bundesverband-green-software.de)
-- [![Application Profiling](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/application-profiling.svg)](https://landscape.bundesverband-green-software.de)
+- [![Application Profiling & Tuning](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/application-profiling-tuning.svg)](https://landscape.bundesverband-green-software.de)
 - [![Carbon Awareness](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/carbon-awareness.svg)](https://landscape.bundesverband-green-software.de)
 - [![Artificial Intelligence](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/artificial-intelligence.svg)](https://landscape.bundesverband-green-software.de)
