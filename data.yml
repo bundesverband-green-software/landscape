@@ -992,10 +992,8 @@ categories:
           - item:
             name: Energy Monitoring Tool
             description: |
-              EMT is a lightweight tool capable of tracking and reporting the energy consumption of software systems with process-level granularity.
-              While particularly valuable for compute-intensive workloads like machine learning, it's designed for broad applicability across various use cases.
-              The tool supports two usage modes. The Python Context Manager is ideal for instrumenting Python code directly. This mode allows developers to wrap specific code blocks to measure energy consumption with precision. 
-              The Command-Line Interface is designed to tag and monitor running application without modifying the code. This mode is currently under active development and not yet available.
+              EMT is a lightweight tool that tracks and reports the energy consumption of software systems with process-level granularity, including compute-intensive workloads such as machine learning.
+              The Python context manager (EnergyMonitor()) measures individual code blocks. The emt CLI monitors a running application by PID without code changes, with an interactive terminal UI, JSON reports, or a headless Prometheus exporter.
             homepage_url: https://github.com/FairCompute/energy-monitoring-tool
             repo_url: https://github.com/FairCompute/energy-monitoring-tool
             logo: emt.png
