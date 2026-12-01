@@ -19,6 +19,8 @@ Look for an official mark before generating one:
 - README images: `gh api repos/<owner>/<repo>/readme --jq .content | base64 -d`, then find the image URLs.
 - Homepage: `og:image`, `<link rel="icon">` / apple-touch-icon as a last resort.
 
+When a repo ships several marks, or several variants of one, the site's own `<link rel="icon">` / `og:image` is the tiebreak rather than a last resort: it names the variant in use. Check it before reading each candidate, and one file read then settles it.
+
 Download the candidates to a temp dir and **inspect each with the read tool** (images render, SVG as text):
 
 - prefer SVG over raster

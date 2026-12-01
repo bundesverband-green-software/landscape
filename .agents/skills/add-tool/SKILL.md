@@ -40,10 +40,12 @@ for c in yaml.safe_load(open('data.yml'))['categories']:
     print(c['name'])
     for s in c['subcategories']:
         print('  /', s['name'])
+        for i in s.get('items') or []:
+            print('      -', i['name'])
 "
 ```
 
-Match every proposed path to one in the tree. Pick the one that fits the tool **semantically best** as its primary location — that is where the `- item:` block is inserted. Every other resolved path becomes a `second_path` entry (`"Category / Subcategory"`), excluding the primary.
+Match every proposed path to one in the tree. A path that exists is not a path that fits: the dump prints each subcategory's items, so compare the tool against the items already there before accepting a proposal's choice — a proposal names a category from the tool's purpose, and the entries in it may do something else. Pick the path that fits the tool **semantically best** as its primary location — that is where the `- item:` block is inserted. Every other resolved path becomes a `second_path` entry (`"Category / Subcategory"`), excluding the primary.
 
 A tool appears in **at most 2 categories in total** (primary plus its `second_path` entries). If the proposal selects more, keep the best-fitting ones and flag the rest for the user to decide.
 
@@ -53,6 +55,7 @@ A tool appears in **at most 2 categories in total** (primary plus its `second_pa
 - is ambiguous and cannot be resolved from context
 - names a top-level category without a subcategory
 - looks wrong for the tool described (e.g. a measurement tool proposed only under an optimization category)
+- sits in a subcategory whose existing items do a different thing (a tool applying one fixed factor proposed under grid-intensity shifting)
 
 ## Step 3 — build the item
 

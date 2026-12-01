@@ -75,6 +75,7 @@ Local build and serve: see `## Local usage` in `README.md`.
 ## Conventions
 
 - `description` fields and docs are English; `guide.yml` mixes German and English — match the file you edit.
+- Work goes out as a branch plus PR: never commit on `main`, even locally.
 - New tools must meet the prerequisites in `README.md`, section `Propose a new tool` — check them before an entry goes in, not after.
 - The PR template fits a new-tool PR only. Any other PR (link fix, logo, data fix) takes a short body.
 - A PR that an issue reports ends with `Closes #<issue>` on its own last line, so the merge closes the issue.
