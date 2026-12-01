@@ -522,6 +522,15 @@ categories:
             extra:
               documentation_url: https://docs.green-coding.io/docs/prologue/philosophy-methodology/
 
+          - item:
+            name: Aspen
+            description: Aspen estimates the energy use, carbon emissions and water consumption of GitHub Actions for a repository, an organisation or a personal account. It works from workflow job durations or the GitHub billing report and does not measure energy on the runner.
+            homepage_url: https://aspen.digitalpebble.com/
+            repo_url: https://github.com/DigitalPebble/aspen
+            logo: aspen.svg
+            extra:
+              documentation_url: https://aspen.digitalpebble.com/methodology/
+
   - name: Artificial Intelligence
     subcategories:
 
