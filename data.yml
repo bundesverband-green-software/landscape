@@ -1321,6 +1321,13 @@ categories:
             repo_url: https://github.com/liti-dev/vscarbon
             logo: unofficial/vscarbon.svg
 
+          - item:
+            name: GreenScheduled
+            description: A Java library that moves scheduled jobs to the lowest-carbon window in a time range, using a @GreenScheduled annotation for Spring Boot and Quarkus and the carbonintensity.io forecast.
+            homepage_url: https://github.com/carbonintensityio/green-scheduler
+            repo_url: https://github.com/carbonintensityio/green-scheduler
+            logo: green-scheduled.png
+
       - name: Artificial Intelligence
         items:
 
