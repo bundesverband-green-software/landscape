@@ -1340,6 +1340,15 @@ categories:
             repo_url: https://github.com/liti-dev/vscarbon
             logo: unofficial/vscarbon.svg
 
+          - item:
+            name: Tidegap
+            description: An MCP server and CLI that queue an AI agent's non-urgent tasks and run them at the cleanest grid hour before the deadline, reading the carbon intensity forecast and returning a signed receipt.
+            homepage_url: https://www.tidegap.com/
+            repo_url: https://github.com/tidegap/tidegap
+            logo: tidegap.svg
+            extra:
+              documentation_url: https://www.tidegap.com/docs
+
       - name: Artificial Intelligence
         items:
 
