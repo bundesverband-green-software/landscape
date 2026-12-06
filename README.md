@@ -13,16 +13,31 @@ The landscape is open to all Green Software tools. We only require a minimal set
 - **The project must be related to Green Software**
 - **The tool must be publicly available and functional** (minimum beta status)
 - **User documentation must be provided** (installation guide, usage instructions, or tutorial)
-- **Methodology documentation must explain how metrics are calculated**:
-    - For each output metric, describe the measurement or calculation approach
-    - Include data sources, key formulas, and underlying assumptions
-    - Complete mathematical formulas aren't required, but the basic methodology must be clear
-    - *Example:* \
-      Carbon emissions are calculated as the sum of operational and embodied emissions. The tool uses model-based measurement with CPU utilization as the primary input. Operational emissions combine CPU utilization measurements with energy intensity coefficients from [Cloud Carbon Footprint](https://www.cloudcarbonfootprint.org/docs/methodology#appendix-i-energy-coefficients) and location-based average grid intensity from regional carbon intensity data. Embodied emissions are derived from [BoaviztAPI](https://api.boavizta.org/docs), covering the manufacturing impact of CPU, RAM, and storage components allocated over their expected lifespan. Emission scopes covered: Scope 2 (operational) and Scope 3 (embodied hardware). Current limitations: network infrastructure and peripheral components are not yet included in the calculation.
+- **Methodology documentation must explain how metrics are calculated** (data sources, key formulas, underlying assumptions). See [Methodology requirement](#methodology-requirement)
 
 If you would like to propose a new tool for the landscape, please create an issue using the template [Tool Proposal](https://github.com/bundesverband-green-software/landscape/issues/new?template=propose_tool_issue_template.yml) and fill in the required information.
 
 To propose an AI service provider (inference, model serving, GPU compute, routing, or managed AI services), use the [AI Service Provider Proposal](https://github.com/bundesverband-green-software/landscape/issues/new?template=propose_ai_provider_issue_template.yml) template instead.
+
+## Methodology requirement
+
+Methodology is a central criterion for us. A tool's results can only be assessed if it is traceable how they were measured and calculated.
+
+**What has to be documented.** For every metric the tool outputs, public documentation describes the measurement or calculation approach, and the data sources, key formulas and underlying assumptions behind it. Complete mathematical formulas are not required, but the basic methodology has to be clear. Known limitations belong in there as well. A stated gap costs nothing, an unstated one makes the numbers unusable.
+
+**Where it has to be documented.** Anywhere public that we can link, in the current documentation rather than an archived copy. A page that only claims a methodology without publishing it does not count.
+
+**What the [Tool Proposal](https://github.com/bundesverband-green-software/landscape/issues/new?template=propose_tool_issue_template.yml) issue asks.** The template asks for:
+
+- the metrics the tool outputs
+- whether it measures directly or model-based
+- for direct measurement, the hardware, power meters and sampling configuration
+- for a model-based approach, the source data behind each model
+- for carbon emissions, the grid intensity method (market or location based) and the emission scopes covered
+
+Example of a methodology statement that satisfies this:
+
+> Carbon emissions are calculated as the sum of operational and embodied emissions. The tool uses model-based measurement with CPU utilization as the primary input. Operational emissions combine CPU utilization measurements with energy intensity coefficients from [Cloud Carbon Footprint](https://www.cloudcarbonfootprint.org/docs/methodology#appendix-i-energy-coefficients) and location-based average grid intensity from regional carbon intensity data. Embodied emissions are derived from [BoaviztAPI](https://api.boavizta.org/docs), covering the manufacturing impact of CPU, RAM, and storage components allocated over their expected lifespan. Emission scopes covered: Scope 2 (operational) and Scope 3 (embodied hardware). Current limitations: network infrastructure and peripheral components are not yet included in the calculation.
 
 ## Structure
 
