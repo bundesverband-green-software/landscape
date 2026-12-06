@@ -1105,6 +1105,14 @@ categories:
             extra:
               documentation_url: https://github.com/bluehands/Website-Carbon-Meter#how-it-works
 
+          - item:
+            name: Grammage
+            description: A commercial website carbon audit that loads pages in a real browser under a fixed, repeatable protocol, scores each page out of 100 and reports grams of CO2e per visit, runnable from CI.
+            homepage_url: https://getgrammage.com/en/
+            logo: grammage.svg
+            extra:
+              documentation_url: https://getgrammage.com/en/method/
+
       - name: Website Energy Measurement
         items:
 
