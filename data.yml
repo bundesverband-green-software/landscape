@@ -1046,6 +1046,17 @@ categories:
             logo: unofficial/energat.svg
             project: "archived"
 
+          - item:
+            name: Joule Profiler
+            description: A Rust CLI and library that profiles the energy of a Linux program from RAPL, perf_event and NVML at process and cgroup scope, and splits the run into named phases to show which part of the program spends the energy.
+            homepage_url: https://joule-profiler.github.io/
+            repo_url: https://github.com/joule-profiler/joule-profiler
+            logo: joule-profiler.svg
+            second_path:
+              - "Code / Code Level Energy Measurement"
+            extra:
+              documentation_url: https://joule-profiler.github.io/
+
   - name: Website
     subcategories:
 
