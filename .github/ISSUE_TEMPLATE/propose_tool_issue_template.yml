@@ -134,6 +134,19 @@ body:
     validations:
       required: false
 
+  - type: textarea
+    id: external_values
+    attributes:
+      label: "If the tool uses values it does not compute itself: which service provides them, and where is its methodology documented?"
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: |
+
+        Example: grid carbon intensity from the Electricity Maps API, methodology: https://www.electricitymaps.com/data/methodology
+
   - type: dropdown
     id: grid_intensity_method
     attributes:

@@ -15,6 +15,8 @@ The landscape is open to all Green Software tools. We require only a few prerequ
 - user documentation exists (installation guide, usage instructions, or tutorial)
 - methodology documentation explains how metrics are calculated (data sources, key formulas, underlying assumptions). See [Methodology](#methodology)
 
+The entry stays out until every prerequisite is met.
+
 To propose a new tool, create an issue with the [Tool Proposal](https://github.com/bundesverband-green-software/landscape/issues/new?template=propose_tool_issue_template.yml) template and fill in the required information.
 
 To propose an AI service provider (inference, model serving, GPU compute, routing, or managed AI services), use the [AI Service Provider Proposal](https://github.com/bundesverband-green-software/landscape/issues/new?template=propose_ai_provider_issue_template.yml) template instead.
