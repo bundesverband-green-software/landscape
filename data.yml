@@ -330,7 +330,7 @@ categories:
             second_path:
               - "Website / Website Carbon Estimation"
             extra:
-              documentation_url: https://github.com/Root-Branch/cardamon-web-model
+              documentation_url: https://cardamon.io/sci
 
       - name: Monitoring & Tracing
         items:
