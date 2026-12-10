@@ -37,6 +37,8 @@ categories:
 
           In der Kategorie "Infrastructure & Cluster Level" stehen "Public Cloud" für Tools, die den Fußabdruck aus Daten des Cloud-Anbieters ableiten (Abrechnungs- und Nutzungsdaten, veröffentlichte Faktoren), und "Bare-Metal & Host Level" für Tools, die Energie direkt am physischen Host oder Hypervisor auslesen (RAPL, BMC/IPMI, Hypervisor-APIs) – das schließt VMs ein, die von der Host-Seite aus gemessen werden. "Kubernetes" umfasst die Zurechnung innerhalb des Clusters auf Basis von cgroups, eBPF oder Cluster-Metriken.
 
+          In der Kategorie "Code" umfasst "Code Level Energy Measurement" Tools, die die Energie von Software messen, auf die sie gerichtet werden – ein Programm, ein Test, ein Codeblock oder eine Methode –, unabhängig davon, wo die Messung sitzt: als Bibliothek im Programm, als Java-Agent oder als Profiler, der das Programm von außen startet.
+
       - subcategory: "Kennzeichnung 'In Active Use by BvGS Members'"
         content: |
 
@@ -85,6 +87,8 @@ categories:
           Categories can be filtered using the filter function at the top left.
 
           In the "Infrastructure & Cluster Level" category, "Public Cloud" covers tools that derive the footprint from data provided by the cloud provider (billing and usage data, published factors), while "Bare-Metal & Host Level" covers tools that read energy directly from the physical host or hypervisor (RAPL, BMC/IPMI, hypervisor APIs) – this includes VMs measured from the host side. "Kubernetes" covers attribution inside the cluster based on cgroups, eBPF or cluster metrics.
+
+          In the "Code" category, "Code Level Energy Measurement" covers tools that measure the energy of software you point them at – a program, a test, a code block or a method – regardless of where the meter sits: a library inside the program, a Java agent, or a profiler that starts the program from outside.
 
       - subcategory: "Label 'In Active Use by BvGS Members'"
         content: |
