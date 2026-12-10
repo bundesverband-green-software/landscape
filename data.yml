@@ -1220,7 +1220,7 @@ categories:
             extra:
               documentation_url: https://www.cycloid.io/blog/cloud-carbon-footprint-a-greenops-finops-approach-to-cloud-waste/
 
-      - name: Application Profiling
+      - name: Application Profiling & Tuning
         items:
 
           - item:
@@ -1230,6 +1230,15 @@ categories:
             logo: elastic.svg
             extra:
               documentation_url: https://www.elastic.co/docs/solutions/observability/infra-and-hosts/universal-profiling
+
+          - item:
+            name: Kernel Tuner
+            description: An auto-tuner for GPU kernels in CUDA, HIP and OpenCL that searches a parameter space for speed or for energy, using power capping, clock frequency tuning and user-defined metrics.
+            homepage_url: https://kerneltuner.github.io/
+            repo_url: https://github.com/KernelTuner/kernel_tuner
+            logo: kernel-tuner.png
+            extra:
+              documentation_url: https://kerneltuner.github.io/kernel_tuner/stable/
 
       - name: Kubernetes
         items:
