@@ -696,7 +696,7 @@ categories:
             extra:
               documentation_url: https://github.com/huggingface/optimum-benchmark#readme
 
-  - name: Databases
+  - name: Measurement Utilities
     subcategories:
 
       - name: Grid Carbon Intensity API Service
@@ -745,7 +745,7 @@ categories:
             extra:
               documentation_url: https://carbonintensity.org.uk/#methodology
 
-      - name: IT Emission Inventory
+      - name: IT Emission Factors
         items:
 
           - item:
@@ -795,6 +795,16 @@ categories:
             logo: greencalculus.png
             extra:
               documentation_url: https://greencalculus.com/methodology/
+
+      - name: Automation
+        items:
+
+          - item:
+            name: Experiment Runner
+            description: Experiment Runner is a generic framework to automatically execute measurement-based experiments on any platform. The experiments are user-defined, can be completely customized, and expressed in python code.
+            homepage_url: https://github.com/S2-group/experiment-runner
+            repo_url: https://github.com/S2-group/experiment-runner
+            logo: unofficial/experiment-runner.svg
 
   - name: Data Aggregation
     subcategories:
@@ -1186,21 +1196,6 @@ categories:
             extra:
               documentation_url: https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/Web_Inspector_Tutorial/Introduction/Introduction.html
 
-  - name: Measurement Utilities
-    subcategories:
-
-      - name: Automation
-        items:
-
-          - item:
-            name: Experiment Runner
-            description: Experiment Runner is a generic framework to automatically execute measurement-based experiments on any platform. The experiments are user-defined, can be completely customized, and expressed in python code.
-            homepage_url: https://github.com/S2-group/experiment-runner
-            repo_url: https://github.com/S2-group/experiment-runner
-            logo: unofficial/experiment-runner.svg
-
-
-
   - name: Optimization
     subcategories:
 
@@ -1370,7 +1365,7 @@ categories:
             logo: unofficial/carbon-aware-computing-com.svg
             project: "in-active-use-by-members"
             second_path:
-              - "Databases / Grid Carbon Intensity API Service"
+              - "Measurement Utilities / Grid Carbon Intensity API Service"
             extra:
               documentation_url: https://github.com/bluehands/Carbon-Aware-Computing#methodology
 
