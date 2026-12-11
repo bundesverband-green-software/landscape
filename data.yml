@@ -208,6 +208,18 @@ categories:
               documentation_url: https://ceems.dev/docs/advanced/power-consumption/
 
           - item:
+            name: Alumet
+            description: Modular measurement agent that collects high-frequency energy and resource metrics from CPUs (RAPL), GPUs (NVML) and other sources, and attributes consumption to processes, containers and Kubernetes or HPC jobs.
+            homepage_url: https://alumet.dev/
+            repo_url: https://github.com/alumet-dev/alumet
+            logo: alumet.svg
+            second_path:
+              - "Infrastructure & Cluster Level / Kubernetes"
+              - "Device & Process Level / Process Metrics Exporter"
+            extra:
+              documentation_url: https://alumet-dev.github.io/user-book/
+
+          - item:
             name: Dynatrace Cost & Carbon Optimization
             description: | 
               Cost & Carbon Optimization is a proprietary app for the Dynatrace ecosystem that can report carbon emissions and public cloud costs for all hosts monitored by OneAgent, and provides carbon emissions and energy consumption metrics for Kubernetes infrastructure monitored by Dynatrace.
