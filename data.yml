@@ -624,7 +624,7 @@ categories:
 
           - item:
             name: SOMA AI
-            description: Commercial platform built on the open SAEF emission factors. AI4AI reports a company's AI cost, electricity, water and carbon by tool, team and model, and an API lets AI platforms account their customers' AI usage with monthly statements.
+            description: Commercial platform built on the open SAEF emission factors. It reports a company's AI cost, electricity, water and carbon by tool, team and model, and offers an API for AI platforms to account their customers' AI usage with monthly statements.
             homepage_url: https://somaai.earth/
             logo: soma-ai.webp
             license: "Proprietary"
