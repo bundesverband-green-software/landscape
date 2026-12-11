@@ -53,14 +53,14 @@ Filenames are lowercase kebab-case, initials and punctuation included (`CO2.js.s
 
 ## Badges
 
-`badges/` holds one shields.io-style SVG per **subcategory name**, linked from `BADGES.md` (repo-relative paths) and `BADGES_SHIELDS_IO.md` (equivalent shields.io URLs). Both lists follow the order of `data.yml`.
+`badges/` holds one shields.io-style SVG per **subcategory name**, linked from `BADGES.md` (raw.githubusercontent URLs) and `BADGES_SHIELDS_IO.md` (equivalent shields.io URLs). Both lists follow the order of `data.yml`.
 
 - Filename is the same lowercase kebab-case slug as a logo, derived from the subcategory name alone: `Bare-Metal & Host Level` → `bare-metal-host-level.svg`.
 - The slug drops the parent category, so a name used twice shares one file: `Kubernetes` exists under Infrastructure & Cluster Level and under Optimization, and `badges/kubernetes.svg` serves both, listed once.
 - Top-level categories have no badge.
 - A new subcategory needs a badge file plus one line in each list; a renamed one needs the file renamed and its line edited in both.
 
-The SVGs are static copies of a sibling, each with the label `Green Software Landscape` and a right section sized to its own text. Nothing generates them and landscape2 does not check them, so a tree change leaves them silently stale. After any change to the subcategory names, verify by hand that every subcategory in `data.yml` has a file in `badges/` and a line in both lists, and that a copied badge has its `<title>`, `aria-label` and right-section widths rewritten.
+The SVGs are shields.io's flat badge output, each with the label `Green Software Landscape` and a right section sized to its own text. Nothing in the build generates them and landscape2 does not check them, so a tree change leaves them silently stale. After any change to the subcategory names, run the badges skill (`.agents/skills/badges/SKILL.md`): `badges_sync.py --check` fails while anything is stale, `--write` fetches missing or renamed badges and rewrites the lists.
 
 ## Validate before finishing any YAML change
 
