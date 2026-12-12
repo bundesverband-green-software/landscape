@@ -330,14 +330,6 @@ categories:
             repo_url: https://github.com/RETIT/opentelemetry-javaagent-extension
             logo: unofficial/opentelemetry-java-agent-extension.svg
 
-          - item:
-            name: LIMo
-            description: A lightweight monitoring tool for calculating the energy consumption of microservices in Docker containers.
-            homepage_url: https://github.com/qaware/microservice-energy-consumption-benchmark/blob/main/tools/limo/README.md
-            repo_url: https://github.com/qaware/microservice-energy-consumption-benchmark/tree/main/tools/limo
-            logo: unofficial/limo.svg
-            project: "archived"
-
   - name: Desktop & Mobile
     subcategories:
 
