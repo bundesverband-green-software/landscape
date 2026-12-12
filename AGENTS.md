@@ -29,7 +29,7 @@ Required fields:
 ```
 
 - `repo_url`, `blog` — optional links.
-- `license` — leave it out; landscape2 fetches it from GitHub. Set it only when fetching fails (no repo, or `repo_url` missing).
+- `license` — leave it out; landscape2 fetches it from GitHub. Set it only next to a `repo_url`, to override what GitHub reports (GitHub detects nothing or the wrong license). Landscape2 attaches the field to the item's repository; without a `repo_url` it is silently dropped and never renders, so never set it on a repo-less tool.
 - `project` — exactly two values exist. `"archived"` greys the tool out; `"in-active-use-by-members"` means member organizations use it in practice. It is **not** CNCF-style maturity.
 - `second_path` — `"Category / Subcategory"` strings; both parts must match names in `data.yml` exactly.
 - `extra.documentation_url` — prefer the page that describes the methodology (how metrics are measured/calculated), else the main user docs:

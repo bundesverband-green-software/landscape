@@ -118,6 +118,7 @@ categories:
             homepage_url: https://www.cloudassess.org/
             repo_url: https://github.com/kleis-technology/cloud-assess
             logo: cloudassess.svg
+            license: "AGPL-3.0-or-later or commercial"
             extra:
               documentation_url: https://github.com/kleis-technology/cloud-assess#how-does-it-work
 
@@ -276,6 +277,7 @@ categories:
             homepage_url: https://www.techcarbonstandard.org/estimator
             repo_url: https://github.com/ScottLogic/sl-tech-carbon-estimator/
             logo: unofficial/technology-carbon-estimator.svg
+            license: "Proprietary"
             extra:
               documentation_url: https://www.techcarbonstandard.org/
 
@@ -663,6 +665,7 @@ categories:
             homepage_url: https://ml.energy/leaderboard/
             repo_url: https://github.com/ml-energy/leaderboard
             logo: unofficial/ml-energy.svg
+            license: "Apache-2.0"
             extra:
               documentation_url: https://github.com/ml-energy/benchmark
 
@@ -873,6 +876,7 @@ categories:
             homepage_url: https://github.com/borisruf/carbon-footprint-modeling-tool
             repo_url: https://github.com/borisruf/carbon-footprint-modeling-tool
             logo: unofficial/carbon-footprint-modeling-tool.svg
+            license: "MIT"
             extra:
               documentation_url: https://arxiv.org/abs/2310.01278
 
@@ -919,6 +923,7 @@ categories:
             homepage_url: https://perfwiki.github.io/
             repo_url: https://web.git.kernel.org/pub/scm/linux/kernel/git/perf/perf-tools-next.git/
             logo: unofficial/perf.svg
+            license: "GPL-2.0-only"
             project: "in-active-use-by-members"
 
           - item:
