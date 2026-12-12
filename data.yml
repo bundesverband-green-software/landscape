@@ -628,6 +628,8 @@ categories:
             homepage_url: https://somaai.earth/
             logo: soma-ai.webp
             license: "Proprietary"
+            second_path:
+              - "Data Aggregation / Organizational Level"
             extra:
               documentation_url: https://somaai.earth/ai-footprint/methodology
 
