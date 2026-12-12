@@ -915,7 +915,6 @@ categories:
             description: Commercial service that connects an organisation's AI tools (Claude Code, Claude API, OpenAI API, Codex, OpenRouter and more) and reports their cost, energy, water and CO2e by team and by model, with monthly reviews and costed options to reduce both. Estimates are model-based, calculated from token volumes with a versioned public methodology. Built by the creator of the open-source claude-carbon plugin, whose per-machine method it extends to whole teams.
             homepage_url: https://tokenclimate.com/en
             logo: tokenclimate.svg
-            license: "Proprietary"
             second_path:
               - "Artificial Intelligence / AI Inference"
             extra:
