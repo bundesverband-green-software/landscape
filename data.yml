@@ -118,6 +118,7 @@ categories:
             homepage_url: https://www.cloudassess.org/
             repo_url: https://github.com/kleis-technology/cloud-assess
             logo: cloudassess.svg
+            license: "AGPL-3.0-or-later or commercial"
             extra:
               documentation_url: https://github.com/kleis-technology/cloud-assess#how-does-it-work
 
@@ -276,6 +277,7 @@ categories:
             homepage_url: https://www.techcarbonstandard.org/estimator
             repo_url: https://github.com/ScottLogic/sl-tech-carbon-estimator/
             logo: unofficial/technology-carbon-estimator.svg
+            license: "Proprietary"
             extra:
               documentation_url: https://www.techcarbonstandard.org/
 
@@ -873,6 +875,7 @@ categories:
             homepage_url: https://github.com/borisruf/carbon-footprint-modeling-tool
             repo_url: https://github.com/borisruf/carbon-footprint-modeling-tool
             logo: unofficial/carbon-footprint-modeling-tool.svg
+            license: "MIT"
             extra:
               documentation_url: https://arxiv.org/abs/2310.01278
 
