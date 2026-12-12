@@ -916,6 +916,8 @@ categories:
             homepage_url: https://tokenclimate.com/en
             logo: tokenclimate.svg
             license: "Proprietary"
+            second_path:
+              - "Artificial Intelligence / AI Inference"
             extra:
               documentation_url: https://tokenclimate.com/en/methodology
 
