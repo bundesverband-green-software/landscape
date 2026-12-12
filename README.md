@@ -19,13 +19,19 @@ If you would like to propose a new tool for the landscape, please create an issu
 
 To propose an AI service provider (inference, model serving, GPU compute, routing, or managed AI services), use the [AI Service Provider Proposal](https://github.com/bundesverband-green-software/landscape/issues/new?template=propose_ai_provider_issue_template.yml) template instead.
 
+The entry stays out until every prerequisite is met.
+
 ## Methodology requirement
 
 Methodology is a central criterion for us. A tool's results can only be assessed if it is traceable how they were measured and calculated.
 
 **What has to be documented.** For every metric the tool outputs, public documentation describes the measurement or calculation approach, and the data sources, key formulas and underlying assumptions behind it. Complete mathematical formulas are not required, but the basic methodology has to be clear. Known limitations belong in there as well. A stated gap costs nothing, an unstated one makes the numbers unusable.
 
-**Where it has to be documented.** Anywhere public that we can link, in the current documentation rather than an archived copy. A page that only claims a methodology without publishing it does not count.
+**Values the tool does not compute itself.** A tool that consumes a value from another service (grid carbon intensity from an API, emission factors from a database, output of another tool) names that service and links its methodology. If the service publishes no methodology, the proposal says so in one line, and the entry makes no measured-reduction claim.
+
+**Tools without an output metric.** A tool that computes no metric needs no methodology. One line in the proposal says what the tool does instead.
+
+**Where it has to be documented.** Anywhere public that we can link, in the current documentation rather than an archived copy. A page that only claims a methodology without publishing it does not count. The link goes into `extra.documentation_url` in `data.yml`. A repository README counts when it is the only documentation, and it gets linked even when the repository is also the homepage.
 
 **What the [Tool Proposal](https://github.com/bundesverband-green-software/landscape/issues/new?template=propose_tool_issue_template.yml) issue asks.** The template asks for:
 
@@ -33,6 +39,7 @@ Methodology is a central criterion for us. A tool's results can only be assessed
 - whether it measures directly or model-based
 - for direct measurement, the hardware, power meters and sampling configuration
 - for a model-based approach, the source data behind each model
+- the service behind every value the tool takes from another service, and that service's methodology
 - for carbon emissions, the grid intensity method (market or location based) and the emission scopes covered
 
 Example of a methodology statement that satisfies this:
