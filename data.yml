@@ -612,6 +612,27 @@ categories:
             extra:
               documentation_url: https://ecologits.ai/
 
+          - item:
+            name: SAEF
+            description: The SOMA AI Emission Factors dataset, giving carbon, energy and water factors per million AI inference tokens by model class and cloud region, with a Python calculator and scripts that recompute the published numbers. It is the open dataset behind SOMA AI's commercial platform.
+            homepage_url: https://somaai.earth/ai-footprint/factors
+            repo_url: https://github.com/guillermollopis/soma-ai-emission-factors
+            logo: unofficial/saef.svg
+            license: "SOMA AI Emission Factors Data Licence 1.0 (Non-Commercial)"
+            extra:
+              documentation_url: https://somaai.earth/ai-footprint/methodology
+
+          - item:
+            name: SOMA AI
+            description: Commercial platform built on the open SAEF emission factors. It reports a company's AI cost, electricity, water and carbon by tool, team and model, and offers an API for AI platforms to account their customers' AI usage with monthly statements.
+            homepage_url: https://somaai.earth/
+            logo: soma-ai.webp
+            license: "Proprietary"
+            second_path:
+              - "Data Aggregation / Organizational Level"
+            extra:
+              documentation_url: https://somaai.earth/ai-footprint/methodology
+
       - name: AI Coding Agents
         items:
 
@@ -774,16 +795,6 @@ categories:
             logo: greencalculus.png
             extra:
               documentation_url: https://greencalculus.com/methodology/
-
-          - item:
-            name: SAEF
-            description: The SOMA AI Emission Factors dataset, giving carbon, energy and water factors per million AI inference tokens by model class and cloud region, with a Python calculator and scripts that recompute the published numbers.
-            homepage_url: https://somaai.earth/ai-footprint/factors
-            repo_url: https://github.com/guillermollopis/soma-ai-emission-factors
-            logo: organization/soma-ai.png
-            license: "SOMA AI Emission Factors Data Licence 1.0 (Non-Commercial)"
-            extra:
-              documentation_url: https://somaai.earth/ai-footprint/methodology
 
   - name: Data Aggregation
     subcategories:
