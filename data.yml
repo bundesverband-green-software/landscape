@@ -622,17 +622,6 @@ categories:
             extra:
               documentation_url: https://somaai.earth/ai-footprint/methodology
 
-          - item:
-            name: SOMA AI
-            description: Commercial platform built on the open SAEF emission factors. It reports a company's AI cost, electricity, water and carbon by tool, team and model, and offers an API for AI platforms to account their customers' AI usage with monthly statements.
-            homepage_url: https://somaai.earth/
-            logo: soma-ai.webp
-            license: "Proprietary"
-            second_path:
-              - "Data Aggregation / Organizational Level"
-            extra:
-              documentation_url: https://somaai.earth/ai-footprint/methodology
-
       - name: AI Coding Agents
         items:
 
@@ -644,18 +633,6 @@ categories:
             logo: unofficial/claude-carbon.svg
             extra:
               documentation_url: https://github.com/gwittebolle/claude-carbon/blob/main/METHODOLOGY.md
-
-          - item:
-            name: Token & CO2 Dashboard
-            description: Collects the token consumption of AI coding agents across a company and displays it alongside an estimate of the associated carbon emissions and API cost, even for subscription models. Data is collected anonymously via plugins on self-hosted infrastructure and can be analysed by provider, model, time, and token type.
-            homepage_url: https://tokendashboard.neuland-bfi.de/
-            repo_url: https://github.com/neuland/tokendashboard
-            logo: token-co2-dashboard.svg
-            extra:
-              documentation_url: https://github.com/neuland/tokendashboard/blob/main/backend/docs/co2-methodology.md
-            second_path:
-              - "Data Aggregation / Organizational Level"
-            project: "in-active-use-by-members"
 
       - name: AI Benchmarks & Leaderboards
         items:
@@ -796,6 +773,43 @@ categories:
             extra:
               documentation_url: https://greencalculus.com/methodology/
 
+      - name: Modeling
+        items:
+
+          - item:
+            name: Impact Framework
+            description: A framework for modeling and analyzing the environmental impact of software systems.
+            homepage_url: https://if.greensoftware.foundation/
+            repo_url: https://github.com/Green-Software-Foundation/if
+            logo: impact-framework.svg
+            extra:
+              documentation_url: https://if.greensoftware.foundation/intro/
+            second_path:
+              - "Infrastructure & Cluster Level / Planning & Calculation"
+
+          - item:
+            name: Carbon Footprint Modeling Tool
+            description: |
+              A data model and a viewer for carbon footprint scenarios.
+              This toolkit makes it easy to create, share and compare emission scenarios.
+              Its purpose is to improve data quality and transparency in the field of carbon footprint quantification.
+            homepage_url: https://github.com/borisruf/carbon-footprint-modeling-tool
+            repo_url: https://github.com/borisruf/carbon-footprint-modeling-tool
+            logo: unofficial/carbon-footprint-modeling-tool.svg
+            extra:
+              documentation_url: https://arxiv.org/abs/2310.01278
+
+          - item:
+            name: e-footprint model
+            description: |
+              A toolkit for exhaustively modeling the environmental impact of digital services.
+              It can model the carbon footprint associated with the fabrication and usage of servers, storage, network (usage only) and end-user devices necessary for the existence of a digital service.
+            homepage_url: https://boavizta.github.io/e-footprint/
+            repo_url: https://github.com/Boavizta/e-footprint
+            logo: unofficial/e-footprint-model.svg
+            extra:
+              documentation_url: https://boavizta.github.io/e-footprint/methodology/
+
       - name: Automation
         items:
 
@@ -806,10 +820,10 @@ categories:
             repo_url: https://github.com/S2-group/experiment-runner
             logo: unofficial/experiment-runner.svg
 
-  - name: Data Aggregation
+  - name: Organizational Level
     subcategories:
 
-      - name: Organizational Level
+      - name: Company Footprint
         items:
 
           - item:
@@ -871,42 +885,30 @@ categories:
             extra:
               documentation_url: https://antarctica.io/research/one-token-model
 
-      - name: Modeling
+      - name: AI Usage Reporting
         items:
 
           - item:
-            name: Impact Framework
-            description: A framework for modeling and analyzing the environmental impact of software systems.
-            homepage_url: https://if.greensoftware.foundation/
-            repo_url: https://github.com/Green-Software-Foundation/if
-            logo: impact-framework.svg
-            extra:
-              documentation_url: https://if.greensoftware.foundation/intro/
+            name: SOMA AI
+            description: Commercial platform built on the open SAEF emission factors. It reports a company's AI cost, electricity, water and carbon by tool, team and model, and offers an API for AI platforms to account their customers' AI usage with monthly statements.
+            homepage_url: https://somaai.earth/
+            logo: soma-ai.webp
             second_path:
-              - "Infrastructure & Cluster Level / Planning & Calculation"
+              - "Artificial Intelligence / AI Inference"
+            extra:
+              documentation_url: https://somaai.earth/ai-footprint/methodology
 
           - item:
-            name: Carbon Footprint Modeling Tool
-            description: |
-              A data model and a viewer for carbon footprint scenarios.
-              This toolkit makes it easy to create, share and compare emission scenarios.
-              Its purpose is to improve data quality and transparency in the field of carbon footprint quantification.
-            homepage_url: https://github.com/borisruf/carbon-footprint-modeling-tool
-            repo_url: https://github.com/borisruf/carbon-footprint-modeling-tool
-            logo: unofficial/carbon-footprint-modeling-tool.svg
+            name: Token & CO2 Dashboard
+            description: Collects the token consumption of AI coding agents across a company and displays it alongside an estimate of the associated carbon emissions and API cost, even for subscription models. Data is collected anonymously via plugins on self-hosted infrastructure and can be analysed by provider, model, time, and token type.
+            homepage_url: https://tokendashboard.neuland-bfi.de/
+            repo_url: https://github.com/neuland/tokendashboard
+            logo: token-co2-dashboard.svg
             extra:
-              documentation_url: https://arxiv.org/abs/2310.01278
-
-          - item:
-            name: e-footprint model
-            description: |
-              A toolkit for exhaustively modeling the environmental impact of digital services.
-              It can model the carbon footprint associated with the fabrication and usage of servers, storage, network (usage only) and end-user devices necessary for the existence of a digital service.
-            homepage_url: https://boavizta.github.io/e-footprint/
-            repo_url: https://github.com/Boavizta/e-footprint
-            logo: unofficial/e-footprint-model.svg
-            extra:
-              documentation_url: https://boavizta.github.io/e-footprint/methodology/
+              documentation_url: https://github.com/neuland/tokendashboard/blob/main/backend/docs/co2-methodology.md
+            second_path:
+              - "Artificial Intelligence / AI Coding Agents"
+            project: "in-active-use-by-members"
 
   - name: Device & Process Level
     subcategories:
