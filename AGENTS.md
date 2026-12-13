@@ -70,12 +70,12 @@ landscape2 validate settings --settings-file settings.yml
 landscape2 validate guide    --guide-file guide.yml
 ```
 
-Local build and serve: see `## Local usage` in `README.md`.
+Local build and serve: see `## Local usage` in `CONTRIBUTING.md`.
 
 ## Conventions
 
 - `description` fields and docs are English; `guide.yml` mixes German and English — match the file you edit.
 - Work goes out as a branch plus PR: never commit on `main`, even locally.
-- New tools must meet the prerequisites in `README.md`, section `Propose a new tool` — check them before an entry goes in, not after.
+- New tools must meet the prerequisites and the methodology requirement in `CONTRIBUTING.md` — check them before an entry goes in, not after.
 - The PR template fits a new-tool PR only. Any other PR (link fix, logo, data fix) takes a short body.
 - A PR that an issue reports ends with `Closes #<issue>` on its own last line, so the merge closes the issue.
