@@ -7,7 +7,7 @@ description: Add a tool to the landscape's data.yml, either from a "Tool Proposa
 
 Repo: `bundesverband-green-software/landscape`. The proposal author is a stranger and the issue template is only a guide — **verify everything against the repository and flag inconsistencies instead of guessing.**
 
-Fit comes before fields. The landscape admits a tool only if it is Green Software related, publicly available and functional (minimum beta), and ships user docs plus methodology docs (`README.md`, section `Propose a new tool`). A candidate missing one still gets its item built, but the gap goes into the Step 6 report: admitting it is the maintainer's call, not yours. The item block's field rules live in `AGENTS.md`, section `Tool entries`.
+Fit comes before fields. The landscape admits a tool only if it is Green Software related, publicly available and functional (minimum beta), and ships user docs plus methodology docs (prerequisites and detailed methodology requirement in `CONTRIBUTING.md`). A candidate missing one still gets its item built, but the gap goes into the Step 6 report: admitting it is the maintainer's call, not yours. The item block's field rules live in `AGENTS.md`, section `Tool entries`.
 
 ## Step 1 — get the input
 
