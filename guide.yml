@@ -18,9 +18,19 @@ categories:
       - subcategory: "Hintergrund"
         content: |
 
-          Diese Landkarte wurde vom Arbeitskreis "Tools & Messverfahren" der deutschen Organisation [Bundesverbands Green Software e.V.](https://www.bundesverband-green-software.de/) (BVGS) kreiert, mit dem Ziel, einen Überblick über das stetig wachsende Green Software-Ökosystem zu geben und basierend auf eigenen Praxiserfahrungen konkrete Empfehlungen aussprechen zu können.
+          Diese Landkarte wurde vom Arbeitskreis "Tools & Messverfahren" der deutschen Organisation [Bundesverbands Green Software e.V.](https://www.bundesverband-green-software.de/) (BVGS) kreiert, mit dem Ziel, einen Überblick über das stetig wachsende Green Software-Ökosystem zu geben. Eigene Praxiserfahrungen fließen dabei in die Aufnahme neuer Tools und in die Kategorisierung ein.
           Die Landkarte enthält sowohl Werkzeuge zum Messen als auch zum Optimieren, da beides essentiell für die Erreichung der Ziele von Green Software ist.
           Sie wurde inspiriert von der [CNCF Landscape](https://landscape.cncf.io/) und verwendet den gleichen Static-Site-Generator, um sie zu erstellen.
+
+          Fünf Hauptziele der Landkarte: einen klaren Überblick über das Ökosystem geben, ansprechend zum Teilen sein, eine verständliche Kategorisierung bieten, leicht erweiterbar sein und praktischen Nutzen bieten.
+
+      - subcategory: "Grenzen der Landkarte"
+        content: |
+
+          Die Landkarte ist ein Überblick, kein Auswahl-Radar. Sie sagt nicht, welches Tool am besten zur eigenen Software passt.
+          Auch vergleicht sie nicht die Methoden, Messgrößen (z. B. Hardwareauslastung, Leistung, Energie, CO₂, Wasser), Lebenszyklus-Phasen oder die Genauigkeit der Tools.
+          Diese Details liefert die Methodik-Dokumentation des jeweiligen Tools, verlinkt über den "Documentation"-Link des Tools.
+          Dass eine solche Dokumentation existiert, ist Aufnahmekriterium (siehe "Methodik-Dokumentation").
 
       - subcategory: "Aufbau"
         content: |
@@ -69,9 +79,19 @@ categories:
       - subcategory: "Background"
         content: |
 
-          This landscape was created by the "Tools & Measurement" working group of the German organization [Bundesverband Green Software e.V.](https://www.bundesverband-green-software.de/) (BVGS) with the aim of providing an overview of the constantly growing green software ecosystem and making concrete recommendations based on its own practical experience.
+          This landscape was created by the "Tools & Measurement" working group of the German organization [Bundesverband Green Software e.V.](https://www.bundesverband-green-software.de/) (BVGS) with the aim of providing an overview of the constantly growing green software ecosystem. Practical experience informs which tools are added and how they are categorized.
           The landscape contains both measurement and optimization tools, as both are essential for achieving the goals of Green Software.
           It was inspired by the [CNCF Landscape](https://landscape.cncf.io/) and uses the same static site generator to create it.
+
+          The landscape has five main goals: give a clear overview of the ecosystem, be attractive to share, offer an understandable categorization, be easy to extend, and be useful in practice.
+
+      - subcategory: "Limitations"
+        content: |
+
+          The landscape is an overview, not a recommendation radar. It does not tell you which tool best fits your software.
+          It also does not compare tools' methodologies, measured quantities (e.g. hardware utilization, power, energy, CO₂, water), life-cycle stages, or accuracy.
+          These details come from each tool's methodology documentation, linked via the tool's "Documentation" link.
+          The existence of that documentation is a requirement for inclusion (see "Methodology documentation").
 
       - subcategory: "Structure"
         content: |
