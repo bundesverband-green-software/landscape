@@ -78,6 +78,7 @@ What a proposal changes:
 - **`description`** — condense it from the proposal's description (issue) or the homepage/repo description (bare URL), stripping the markup. Methodology detail belongs in `extra.documentation_url` and the PR: studies and factors change, so a short statement at most.
 - **`project`** — `"archived"` when the status is "Deprecated / Archived" or the repo is archived. Nothing in a proposal derives `"in-active-use-by-members"`: set it only if explicitly known, and flag it.
 - **`logo`** — required by the schema, so an entry without it fails validation. Use the proposal's logo only if it is a usable file in `logos/`. Otherwise **do not insert the item**: run the `add-logo` skill first, then continue.
+- **`license`** — never set it from a guess. Follow AGENTS.md: only next to a `repo_url`, to override what GitHub reports. When the license is unclear (no LICENSE file, custom terms like a TERMS.md, a © notice without a grant, or repo and website disagree), set nothing and flag it.
 
 ## Step 4 — methodology answers
 
@@ -98,4 +99,4 @@ landscape2 validate data --data-file data.yml
 
 ## Step 6 — report
 
-End with a short **Needs human decision** list covering every flag from above (unknown categories, missing logo, unclear status, missing methodology URL, suspicious category choices), and say explicitly when there are none.
+End with a short **Needs human decision** list covering every flag from above (unknown categories, missing logo, unclear status, unclear license, missing methodology URL, suspicious category choices), and say explicitly when there are none.
