@@ -68,6 +68,6 @@ header:
   logo: logos/bvgs/logo-bvgs.svg
 
 images:
-  favicon: https://www.bundesverband-green-software.de/favicon-96x96.png
+  favicon: logos/bvgs/favicon-96x96.png
 
 screenshot_width: 1600
