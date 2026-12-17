@@ -19,11 +19,11 @@ categories:
             description: An open source tool that provides visibility and tooling to measure, monitor, and reduce your cloud carbon emissions.
             homepage_url: https://www.cloudcarbonfootprint.org/
             repo_url: https://github.com/cloud-carbon-footprint/cloud-carbon-footprint
-            blog: https://www.cloudcarbonfootprint.org/blog/
             logo: cloudcarbonfootprint.png
             project: "archived"
             extra:
               documentation_url: https://www.cloudcarbonfootprint.org/docs/methodology/
+              blog_url: https://www.cloudcarbonfootprint.org/blog/
 
           - item:
             name: AWS Sustainability Console
@@ -303,7 +303,6 @@ categories:
             name: Green Metrics Tool
             description: The Green Metrics Tool is a developer tool indented for measuring the energy and CO2 consumption of software through a software life cycle analysis (SLCA).
             homepage_url: https://www.green-coding.io/products/green-metrics-tool/
-            blog: https://www.green-coding.io/blog/
             repo_url: https://github.com/green-coding-solutions/green-metrics-tool
             logo: green-metrics-tool.png
             project: "in-active-use-by-members"
@@ -311,12 +310,12 @@ categories:
               - "Website / Website Energy Measurement"
             extra:
               documentation_url: https://docs.green-coding.io/docs/prologue/philosophy-methodology/
+              blog_url: https://www.green-coding.io/blog/
 
           - item:
             name: GreenFrame
             description: Estimates the carbon footprint of a user scenario on a web application. Full-stack analysis (browser, screen, network, server). Can be used standalone, in a CI/CD pipeline, and in conjunction with the greenframe.io service.
             homepage_url: https://greenframe.io/
-            blog: https://marmelab.com/blog/tags/greenframe
             repo_url: https://github.com/marmelab/greenframe-cli
             logo: greenframe.svg
             license: "Elastic-2.0"
@@ -324,6 +323,7 @@ categories:
               - "Website / Website Carbon Estimation"
             extra:
               documentation_url: https://docs.greenframe.io/
+              blog_url: https://marmelab.com/blog/tags/greenframe
 
           - item:
             name: Cardamon
