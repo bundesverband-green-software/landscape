@@ -82,7 +82,7 @@ To generate a placeholder, run [`.agents/skills/add-logo/scripts/generate_logo.p
 
 ### Badges
 
-`badges/` holds one badge per subcategory name, linked from [BADGES.md](BADGES.md) and [BADGES_SHIELDS_IO.md](BADGES_SHIELDS_IO.md). The lists follow `data.yml` order. Badges are derived from the subcategory names in `data.yml`; do not edit badge files or the two lists by hand. Maintainers sync them after a subcategory change (see [MAINTAINING.md](MAINTAINING.md#categories)).
+`badges/` holds one badge per subcategory name, linked from [BADGES.md](BADGES.md) and [BADGES_SHIELDS_IO.md](BADGES_SHIELDS_IO.md). The lists follow `data.yml` order. Badges are derived from the subcategory names in `data.yml`; do not edit badge files or the two lists by hand. Maintainers sync them after a subcategory change (see the [`badges` skill](.agents/skills/badges/SKILL.md)).
 
 ### Pull requests
 

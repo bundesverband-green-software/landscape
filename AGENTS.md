@@ -27,12 +27,12 @@ Tool landscape of the Bundesverband Green Software (<https://landscape.bundesver
 - Indentation is 2-space steps matching the neighbouring entry; multi-line descriptions use the `|` block scalar.
 - Gotcha: a new top-level category also needs a `groups:` entry in `settings.yml`, or it does not render on the site.
 - Before finishing any YAML change, run the three `landscape2 validate` commands in `CONTRIBUTING.md#validation` and verify every `logo:` references an existing file under `logos/`; `validate` does not check logo files.
-- A subcategory added, renamed, moved or dropped: run the badges skill (`MAINTAINING.md#categories`).
+- A subcategory added, renamed, moved or dropped: run the badges skill (`.agents/skills/badges/SKILL.md`).
 
 ## Conventions
 
 - `description` fields and docs are English; `guide.yml` mixes German and English — match the file you edit.
 - Work goes out as a branch plus PR: never commit on `main`, even locally. PR conventions: `CONTRIBUTING.md#pull-requests` (the PR template fits a new-tool PR only; an issue-fixing PR ends with `Closes #<issue>`).
-- For a tool whose authors submitted it, check the four prerequisites and methodology requirement (`CONTRIBUTING.md`) before an entry goes in. For a tool the working group adds on its own initiative, the test is whether it fills a hole in the tree (`MAINTAINING.md#admitting-a-tool`).
+- For a tool whose authors submitted it, check the prerequisites and methodology requirement (`CONTRIBUTING.md`) before an entry goes in. For a tool the working group adds on its own initiative, the test is whether it fills a hole in the tree (`MAINTAINING.md#admitting-a-tool`).
 - Never guess `license` or `project`; flag uncertainty. A skill run ends with a "Needs human decision" list — do not silently resolve it.
 - Local build and serve: see `## Local usage` in `CONTRIBUTING.md`.
