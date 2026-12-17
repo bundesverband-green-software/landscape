@@ -111,6 +111,7 @@ categories:
               - "Artificial Intelligence / AI Inference"
             extra:
               documentation_url: https://greenpixie.com/docs/methodology
+              blog_url: https://greenpixie.com/blog
 
           - item:
             name: Cloud Assess
@@ -161,6 +162,7 @@ categories:
               - "Device & Process Level / Process Metrics Exporter"
             extra:
               documentation_url: https://sustainable-computing.io/kepler/usage/power-attribution/
+              blog_url: https://sustainable-computing.io/blog/
 
           - item:
             name: KEIT
@@ -185,6 +187,7 @@ categories:
               - "Optimization / Kubernetes"
             extra:
               documentation_url: https://easyvirt.gitlab.io/dcscope/user-guide/
+              blog_url: https://www.easyvirt.com/en/our-blog/
 
           - item:
             name: Scaphandre
@@ -394,6 +397,7 @@ categories:
               - "Website / Website Energy Measurement"
             extra:
               documentation_url: https://greenspector.com/en/studio/environmental-impact-measurement/
+              blog_url: https://greenspector.com/en/resources/blog/
 
           - item:
             name: PowDroid
@@ -452,6 +456,7 @@ categories:
               - "Device & Process Level / Device Measurement"
             extra:
               documentation_url: https://docs.codecarbon.io/latest/explanation/methodology/
+              blog_url: https://codecarbon.io/blog/
 
           - item:
             name: Tracarbon
@@ -702,6 +707,7 @@ categories:
             project: "in-active-use-by-members"
             extra:
               documentation_url: https://www.electricitymaps.com/data/methodology
+              blog_url: https://www.electricitymaps.com/resources/publications
 
           - item:
             name: WattTime
@@ -749,6 +755,7 @@ categories:
             project: "in-active-use-by-members"
             extra:
               documentation_url: https://doc.api.boavizta.org/
+              blog_url: https://boavizta.org/en/blog
 
           - item:
             name: Climatiq
@@ -757,6 +764,7 @@ categories:
             logo: climatiq.png
             extra:
               documentation_url: https://www.climatiq.io/methodology
+              blog_url: https://www.climatiq.io/blog
 
           - item:
             name: ResilioDB
@@ -888,6 +896,8 @@ categories:
             logo: aguaro.svg
             second_path:
               -  "Infrastructure & Cluster Level / Public Cloud"
+            extra:
+              blog_url: https://www.aguaro.io/blog
 
           - item:
             name: Antarctica
@@ -913,6 +923,7 @@ categories:
               - "Artificial Intelligence / AI Inference"
             extra:
               documentation_url: https://somaai.earth/ai-footprint/methodology
+              blog_url: https://somaai.earth/blog
 
           - item:
             name: Token & CO2 Dashboard
@@ -1285,6 +1296,8 @@ categories:
             repo_url: https://github.com/kedacore/keda
             logo: keda.png
             project: "in-active-use-by-members"
+            extra:
+              blog_url: https://keda.sh/blog/
 
           - item:
             name: Goldilocks
@@ -1320,6 +1333,8 @@ categories:
             homepage_url: https://kube-green.dev/
             repo_url: https://github.com/kube-green/kube-green
             logo: kube-green.svg
+            extra:
+              blog_url: https://kube-green.dev/blog/
 
           - item:
             name: DailyClean
@@ -1354,6 +1369,7 @@ categories:
             logo: go-kube-downscaler.svg
             extra:
               documentation_url: https://kube-downscaler.io/docs/downscaler
+              blog_url: https://kube-downscaler.io/blog
 
       - name: Carbon Awareness
         items:
@@ -1433,3 +1449,4 @@ categories:
             logo: pruna.png
             extra:
               documentation_url: https://docs.pruna.ai/en/stable/
+              blog_url: https://www.pruna.ai/blog
