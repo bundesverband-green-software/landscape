@@ -7,6 +7,7 @@ Run from the repo root:
 """
 
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -63,11 +64,45 @@ def test_redirect_ignore_reason():
 
 
 def test_rewrite():
-    text = "    homepage_url: https://old\n    blog: https://keep\n"
-    new, changed = cl.rewrite(text, {"https://old": "https://new"})
-    assert changed == 1, changed
+    text = (
+        "    homepage_url: https://old\n"
+        "    extra:\n"
+        "      blog_url: https://keep\n"
+        "      documentation_url: https://docs\n"
+    )
+    new, changed = cl.rewrite(text, {"https://old": "https://new",
+                                     "https://docs": "https://docs-new"})
+    assert changed == 2, changed
     assert "homepage_url: https://new" in new, new
-    assert "blog: https://keep" in new, new
+    assert "blog_url: https://keep" in new, new
+    assert "documentation_url: https://docs-new" in new, new
+
+
+def test_load_owners_fields():
+    """blog_url and documentation_url live under `extra`, not at top level."""
+    data = """categories:
+  - category: c
+    subcategories:
+      - subcategory: s
+        items:
+          - name: Tool
+            homepage_url: https://home.test
+            repo_url: https://repo.test
+            blog: https://stray.test
+            extra:
+              blog_url: https://blog.test
+              documentation_url: https://docs.test
+"""
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "data.yml"
+        path.write_text(data)
+        owners = cl.load_owners(path)
+    assert owners == {
+        "https://home.test": ["Tool (homepage_url)"],
+        "https://repo.test": ["Tool (repo_url)"],
+        "https://blog.test": ["Tool (blog_url)"],
+        "https://docs.test": ["Tool (documentation_url)"],
+    }, owners
 
 
 if __name__ == "__main__":

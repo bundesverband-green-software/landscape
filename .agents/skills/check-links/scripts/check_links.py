@@ -41,7 +41,10 @@ from urllib.parse import urlsplit
 import requests
 import yaml
 
-FIELDS = ("homepage_url", "repo_url", "blog", "documentation_url")
+TOP_FIELDS = ("homepage_url", "repo_url")
+# Nested under `extra` in data.yml (CONTRIBUTING.md#tool-entries).
+EXTRA_FIELDS = ("blog_url", "documentation_url")
+FIELDS = TOP_FIELDS + EXTRA_FIELDS
 DEFAULT_DATA = "data.yml"
 ATTEMPTS = 2
 # Headers that prove a 401/403/429 is a challenge, not a verdict on the page.
@@ -210,7 +213,7 @@ def load_owners(path: Path):
                 name = item.get("name", "?")
                 extra = item.get("extra") or {}
                 for field in FIELDS:
-                    value = extra.get(field) if field == "documentation_url" else item.get(field)
+                    value = extra.get(field) if field in EXTRA_FIELDS else item.get(field)
                     if isinstance(value, str) and value.startswith(("http://", "https://")):
                         owners.setdefault(value, []).append(f"{name} ({field})")
     return owners

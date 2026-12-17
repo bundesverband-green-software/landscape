@@ -5,7 +5,7 @@ description: Check that every URL in data.yml is still reachable and rewrite red
 
 # Check links in `data.yml`
 
-Verifies `homepage_url`, `repo_url`, `blog` and `extra.documentation_url` for every tool. Deduplicated and concurrent, so the whole file is checked in one go.
+Verifies `homepage_url`, `repo_url`, `extra.blog_url` and `extra.documentation_url` for every tool. Deduplicated and concurrent, so the whole file is checked in one go.
 
 Every URL lands in exactly one bucket:
 
