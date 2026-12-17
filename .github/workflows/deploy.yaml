@@ -26,7 +26,7 @@ jobs:
     runs-on:
       labels: ubuntu-latest
     container:
-      image: ghcr.io/cncf/landscape2:latest
+      image: ghcr.io/cncf/landscape2:v1.2.0
       options: --user root
     steps:
       - name: Checkout this repository
