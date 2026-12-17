@@ -28,7 +28,8 @@ Required fields:
   logo: toolname.svg
 ```
 
-- `repo_url`, `blog` — optional links.
+- `repo_url` — set it whenever the tool has a public repository. Optional only because some tools do not; landscape2 fetches the license from it.
+- `extra.blog_url` — optional link to the tool's blog.
 - `license` — leave it out; landscape2 fetches it from GitHub. Set it only next to a `repo_url`, to override what GitHub reports (GitHub detects nothing or the wrong license). Landscape2 attaches the field to the item's repository; without a `repo_url` it is silently dropped and never renders, so never set it on a repo-less tool.
 - `project` — exactly two values exist. `"archived"` greys the tool out; `"in-active-use-by-members"` means member organizations use it in practice. It is **not** CNCF-style maturity.
 - `second_path` — `"Category / Subcategory"` strings; both parts must match names in `data.yml` exactly.
