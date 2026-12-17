@@ -17,7 +17,7 @@ Every URL lands in exactly one bucket:
 | `suspect` | 401/403/429 without a bot-challenge header, 5xx, timeout, other network error, plain `http://` with no upgrade | no |
 | `challenge` | 401/403/429 with `cf-mitigated` / `x-vercel-mitigated: challenge` | no |
 
-Only `broken` sets the exit code: a denial cannot be told apart from bot protection, so it must not block a merge — it still prints on every run, so it stays visible.
+Only `broken` sets the exit code: a denial cannot be told apart from bot protection, so it must not block a merge (`MAINTAINING.md#review-and-merge`) — it still prints on every run, so it stays visible.
 
 ## Step 1 — dry run
 

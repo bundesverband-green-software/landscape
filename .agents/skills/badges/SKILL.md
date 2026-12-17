@@ -5,7 +5,7 @@ description: Sync the category badges with data.yml. Use when a subcategory in d
 
 # Sync the badges
 
-`badges/`, `BADGES.md` and `BADGES_SHIELDS_IO.md` are derived from the subcategory names in `data.yml` (naming and list rules in `AGENTS.md`, section `Badges`); nothing in the build keeps them true, so the script is the check:
+`badges/`, `BADGES.md` and `BADGES_SHIELDS_IO.md` are derived from the subcategory names in `data.yml` (naming and list rules in `MAINTAINING.md#categories`); nothing in the build keeps them true, so the script is the check:
 
 ```sh
 uv run --with pyyaml python .agents/skills/badges/scripts/badges_sync.py

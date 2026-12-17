@@ -4,6 +4,8 @@ Thank you for wanting to improve the Green Software Landscape!
 
 To add a tool, use the issue template from the README, section [Propose a new tool](README.md#propose-a-new-tool). We also accept pull requests that add the tool directly to `data.yml`.
 
+The working group's own review and merge rules are in [MAINTAINING.md](MAINTAINING.md).
+
 Every new tool must meet these prerequisites:
 
 - the project relates to Green Software
@@ -39,13 +41,66 @@ An example of a methodology statement that meets these requirements:
 
 ## Structure
 
-`data.yml` holds all information about the tools and the categories. To add or edit a tool, change only this file. Every tool belongs to one category. The `second_path` field displays a tool in additional categories. The [landscape2 documentation](https://github.com/cncf/landscape2/blob/main/docs/config/data.yml) explains the available fields.
-
-The `project` field does not specify CNCF-style maturity. We set it to `project: "in-active-use-by-members"` to highlight tools that member organizations of the Bundesverband Green Software use in practice.
-
-Logos live in the [logos](./logos/) directory. If no tool logo exists, use the logo of the organization behind the project (subfolder [organization](./logos/organization/)) or generate a text-only placeholder (subfolder [unofficial](./logos/unofficial/)). To generate a placeholder, run [`.agents/skills/add-logo/scripts/generate_logo.py`](./.agents/skills/add-logo/scripts/generate_logo.py). The script renders the tool name in the libre font [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed). Earlier placeholders used [Text-SVG-Generator](https://text-to-svg.com/) with the font "Impact".
+`data.yml` holds all information about the tools and the categories. To add or edit a tool, change only this file. The [landscape2 documentation](https://github.com/cncf/landscape2/blob/main/docs/config/data.yml) explains the available fields.
 
 `settings.yml` defines how the categories split into the two groups, measurement and optimization.
+
+`guide.yml` holds the in-site guide text. Match the language of the section you edit; the file mixes German and English.
+
+### Tool entries
+
+Every entry is an `- item:` block inside a subcategory's `items:`. Required fields are `name`, `description`, `homepage_url` and `logo`. A multi-line `description` uses the `|` block scalar; indentation is 2-space steps matching the neighbouring entry.
+
+- `description` — one or two short plain-text sentences. No Markdown/HTML. Methodology detail belongs in `extra.documentation_url`, not here.
+- `homepage_url` — the tool's homepage; the repository URL only if there is no separate homepage.
+- `repo_url` — set it whenever the tool has a public repository. Landscape2 fetches the license from it.
+- `logo` — relative to `logos/`; the file must exist. See [Logos](#logos).
+- `extra.blog_url` — optional link to the tool's blog. Use this field, not a top-level `blog` key (landscape2 1.2.0 warns on it and drops it).
+- `extra.documentation_url` — prefer the page describing the methodology, else the main user docs. Point to the current/latest version, not an `archive/` path. Methodology spread over several pages: link the main docs page. Skip a page that only claims a methodology without publishing it.
+- `project` — exactly two values exist. `"archived"` greys the tool out; `"in-active-use-by-members"` means member organizations use it in practice. It is **not** CNCF-style maturity. Set `"in-active-use-by-members"` only when member usage is explicitly known. Nothing reported by a tool's authors derives it.
+- `license` — leave it out; landscape2 fetches it from GitHub. Set it only next to a `repo_url`, to override what GitHub reports (GitHub detects nothing or the wrong license). Without a `repo_url` the field is silently dropped and never renders. Never guess: when the license is unclear (no LICENSE file, custom terms, © notice without a grant, repo and website disagree), leave it out.
+
+### Categories
+
+Every tool belongs in exactly one primary category: the semantically best fit, judged against what the items already there actually do, not only the tool's stated purpose.
+
+A tool appears in at most 2 categories in total. Every additional category goes into `second_path` as a `"Category / Subcategory"` string; both parts must match names in `data.yml` exactly. Exclude the primary category from `second_path`. A subcategory's items include entries whose `second_path` names it, so read both before stating what a subcategory holds.
+
+Gotcha: a new top-level category also needs a `groups:` entry in `settings.yml`, or it does not render on the site.
+
+### Logos
+
+Logos live in the [logos](./logos/) directory:
+
+- `logos/` — the tool's own logo (SVG preferred; PNG, JPG and WebP accepted). Prefer a mark on a white or light background, matching the rest of the landscape.
+- `logos/organization/` — the parent organization's logo. Use it only if that organization has exactly one tool in the whole landscape; otherwise use a placeholder.
+- `logos/unofficial/` — generated text-only placeholder.
+
+Filenames are lowercase kebab-case, initials and punctuation included (`CO2.js.svg` → `co2-js.svg`).
+
+To generate a placeholder, run [`.agents/skills/add-logo/scripts/generate_logo.py`](./.agents/skills/add-logo/scripts/generate_logo.py). The script renders the tool name in the libre font [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed). Earlier placeholders used [Text-SVG-Generator](https://text-to-svg.com/) with the font "Impact". Max aspect ratio and line-break rules for generated placeholders are in the [`add-logo` skill](./.agents/skills/add-logo/SKILL.md).
+
+### Badges
+
+`badges/` holds one badge per subcategory name, linked from [BADGES.md](BADGES.md) and [BADGES_SHIELDS_IO.md](BADGES_SHIELDS_IO.md). The lists follow `data.yml` order. Badges are derived from the subcategory names in `data.yml`; do not edit badge files or the two lists by hand. Maintainers sync them after a subcategory change (see [MAINTAINING.md](MAINTAINING.md#categories)).
+
+### Pull requests
+
+Work goes out as a branch plus a pull request: never commit on `main`, even locally.
+
+The [PR template](.github/pull_request_template.md) fits a new-tool PR only. Link fixes, logo updates and data fixes take a short body instead. Keep a new-tool PR short too: answer the template headings briefly, do not repeat a point across sections, and leave out headings that add nothing. A PR that fixes an issue ends with `Closes #<issue>` on its own last line, so the merge closes the issue.
+
+### Validation
+
+Run all three checks before finishing any YAML change:
+
+```sh
+landscape2 validate data     --data-file data.yml
+landscape2 validate settings --settings-file settings.yml
+landscape2 validate guide    --guide-file guide.yml
+```
+
+`validate` does not check that logo files exist. Verify every `logo:` reference points to an existing file under `logos/`.
 
 ## Local usage
 
