@@ -20,6 +20,7 @@ categories:
             homepage_url: https://www.cloudcarbonfootprint.org/
             repo_url: https://github.com/cloud-carbon-footprint/cloud-carbon-footprint
             logo: cloudcarbonfootprint.png
+            # archived 2025-09
             project: "archived"
             extra:
               documentation_url: https://www.cloudcarbonfootprint.org/docs/methodology/
@@ -350,6 +351,7 @@ categories:
             homepage_url: https://github.com/qaware/microservice-energy-consumption-benchmark/blob/main/tools/limo/README.md
             repo_url: https://github.com/qaware/microservice-energy-consumption-benchmark/tree/main/tools/limo
             logo: unofficial/limo.svg
+            # archived 2025-09
             project: "archived"
 
   - name: Desktop & Mobile
@@ -489,6 +491,7 @@ categories:
             homepage_url: https://github.com/ThijsRay/coppers
             repo_url: https://github.com/ThijsRay/coppers
             logo: coppers.svg
+            # archived 2025-05
             project: "archived"
 
       - name: Static Code Analysis
@@ -513,6 +516,7 @@ categories:
             homepage_url: https://github.com/ec0lint/ec0lint
             repo_url: https://github.com/ec0lint/ec0lint
             logo: ec0lint.jpg
+            # archived 2026-09
             project: "archived"
 
           - item:
@@ -521,6 +525,7 @@ categories:
             homepage_url: https://github.com/sesalab/aDoctor
             repo_url: https://github.com/sesalab/aDoctor
             logo: unofficial/adoctor.svg
+            # archived 2025-03
             project: "archived"
 
       - name: CI Pipeline
@@ -604,6 +609,7 @@ categories:
             homepage_url: https://github.com/Breakend/experiment-impact-tracker
             repo_url: https://github.com/Breakend/experiment-impact-tracker
             logo: unofficial/experiment-impact-tracker.svg
+            # archived 2025-05
             project: "archived"
             extra:
               documentation_url: https://breakend.github.io/experiment-impact-tracker/
@@ -1027,6 +1033,7 @@ categories:
             homepage_url: https://github.com/sosy-lab/cpu-energy-meter
             repo_url: https://github.com/sosy-lab/cpu-energy-meter
             logo: unofficial/cpu-energy-meter.svg
+            # archived 2025-05
             project: "archived"
             extra:
               documentation_url: https://doi.org/10.1007/978-3-030-45237-7_8
@@ -1094,6 +1101,7 @@ categories:
             homepage_url: https://hongyu.nl/papers/2023_hotcarbon_energat.pdf
             repo_url: https://github.com/HongyuHe/energat
             logo: unofficial/energat.svg
+            # archived 2025-11
             project: "archived"
 
           - item:
@@ -1334,6 +1342,7 @@ categories:
             homepage_url: https://github.com/Azure/carbon-aware-keda-operator
             repo_url: https://github.com/Azure/carbon-aware-keda-operator
             logo: unofficial/carbon-aware-keda-operator.svg
+            # archived 2025-05
             project: "archived"
             extra:
               documentation_url: https://github.com/Azure/carbon-aware-keda-operator#how-it-works
@@ -1344,6 +1353,7 @@ categories:
             homepage_url: https://github.com/sustainable-computing-io/clever
             repo_url: https://github.com/sustainable-computing-io/clever
             logo: unofficial/clever.svg
+            # archived 2025-05
             project: "archived"
 
           - item:
