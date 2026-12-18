@@ -15,6 +15,7 @@
 - [![AI Benchmarks & Leaderboards](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/ai-benchmarks-leaderboards.svg)](https://landscape.bundesverband-green-software.de)
 - [![Grid Carbon Intensity API Service](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/grid-carbon-intensity-api-service.svg)](https://landscape.bundesverband-green-software.de)
 - [![IT Emission Factors](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/it-emission-factors.svg)](https://landscape.bundesverband-green-software.de)
+- [![Cloud & Hosting Data](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/cloud-hosting-data.svg)](https://landscape.bundesverband-green-software.de)
 - [![Modeling](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/modeling.svg)](https://landscape.bundesverband-green-software.de)
 - [![Automation](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/automation.svg)](https://landscape.bundesverband-green-software.de)
 - [![Company Footprint](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/company-footprint.svg)](https://landscape.bundesverband-green-software.de)

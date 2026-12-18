@@ -788,6 +788,35 @@ categories:
             extra:
               documentation_url: https://greencalculus.com/methodology/
 
+      - name: Cloud & Hosting Data
+        items:
+
+          - item:
+            name: Real Time Cloud
+            description: A Green Software Foundation standard and dataset that normalises the annual region metadata published by cloud providers - PUE, WUE, carbon-free-energy percentage and grid carbon intensity - for AWS, Azure and GCP into a single schema, with a script that projects the current year from previous years' data.
+            homepage_url: https://github.com/Green-Software-Foundation/real-time-cloud
+            repo_url: https://github.com/Green-Software-Foundation/real-time-cloud
+            logo: unofficial/real-time-cloud.svg
+            extra:
+              documentation_url: https://github.com/Green-Software-Foundation/real-time-cloud#readme
+
+          - item:
+            name: Google Region Carbon Info
+            description: Google's machine-readable dataset of sustainability characteristics for Google Cloud regions - hourly carbon-free-energy percentage and grid carbon intensity per region, published as yearly CSVs.
+            homepage_url: https://github.com/GoogleCloudPlatform/region-carbon-info
+            repo_url: https://github.com/GoogleCloudPlatform/region-carbon-info
+            logo: unofficial/google-region-carbon-info.svg
+            extra:
+              documentation_url: https://cloud.google.com/sustainability/region-carbon
+
+          - item:
+            name: Green Web Directory
+            description: A directory of verified green hosting providers, searchable by country and hosting service, drawn from the Green Web Foundation's open Green Web Dataset.
+            homepage_url: https://www.thegreenwebfoundation.org/tools/directory/
+            logo: unofficial/green-web-directory.svg
+            extra:
+              documentation_url: https://www.thegreenwebfoundation.org/what-we-accept-as-evidence-of-green-power/
+
       - name: Modeling
         items:
 
