@@ -10,7 +10,7 @@ Working rules of the Arbeitskreis "Tools & Messverfahren" of Bundesverband Green
 ## Review and merge
 
 - At least one review by a working-group member.
-- A PR stays open for at least one week before merge, so every working-group member had the chance to look at it.
+- A PR that adds new content, deletes content, or changes a category, a scope definition, or these rules stays open for at least one week before merge. Every working-group member can review it during that week. Small technical and textual fixes skip the waiting period.
 - All three `landscape2 validate` commands pass (see [CONTRIBUTING.md](CONTRIBUTING.md#validation)), and every `logo:` references an existing file.
 
 ## Link check
