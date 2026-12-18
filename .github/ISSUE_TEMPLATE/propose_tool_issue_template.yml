@@ -195,3 +195,16 @@ body:
 
         Example: We use an XGBoost Model to get from CPU Utilization to Energy consumption based on average data from the TEADS Open Dataset of AWS Energy Measurements
         Example #2: We get embodied carbon values from the ADEME database
+
+  - type: textarea
+    id: external_values
+    attributes:
+      label: "If the tool uses values it does not compute itself: which service provides them, and where is its methodology documented?"
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: |
+
+        Example: grid carbon intensity from the Electricity Maps API, methodology: https://www.electricitymaps.com/data/methodology
