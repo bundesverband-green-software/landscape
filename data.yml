@@ -688,6 +688,21 @@ categories:
             extra:
               documentation_url: https://github.com/huggingface/optimum-benchmark#readme
 
+  - name: Benchmarks & Scorecards
+    subcategories:
+
+      - name: Software Benchmarks
+        items:
+
+          - item:
+            name: Energy ID
+            description: A database of benchmarked software that lists energy, CO2 and SCI scores for open-source applications, CLI tools and programming-language constructs across typical tasks, measured with the Green Metrics Tool. It also publishes the Software Energy Bill of Materials (SEBOM).
+            homepage_url: https://www.green-coding.io/products/energy-id/
+            repo_url: https://github.com/green-coding-solutions/SEBOM
+            logo: unofficial/energy-id.svg
+            extra:
+              documentation_url: https://docs.green-coding.io/docs/prologue/philosophy-methodology/
+
   - name: Measurement Utilities
     subcategories:
 

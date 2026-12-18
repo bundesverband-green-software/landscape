@@ -59,6 +59,7 @@ groups:
       - Code
       - Organizational Level
       - Device & Process Level
+      - Benchmarks & Scorecards
       - Measurement Utilities
   - name: Optimization
     categories:
