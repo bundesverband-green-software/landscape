@@ -57,7 +57,7 @@ Every entry is an `- item:` block inside a subcategory's `items:`. Required fiel
 - `logo` — relative to `logos/`; the file must exist. See [Logos](#logos).
 - `extra.blog_url` — optional link to the tool's blog. Use this field, not a top-level `blog` key (landscape2 1.2.0 warns on it and drops it).
 - `extra.documentation_url` — prefer the page describing the methodology, else the main user docs. Point to the current/latest version, not an `archive/` path. Methodology spread over several pages: link the main docs page. Skip a page that only claims a methodology without publishing it.
-- `project` — exactly two values exist. `"archived"` greys the tool out; `"in-active-use-by-members"` means member organizations use it in practice. It is **not** CNCF-style maturity. Set `"in-active-use-by-members"` only when member usage is explicitly known. Nothing reported by a tool's authors derives it.
+- `project` — exactly two values exist. `"archived"` greys the tool out; `"in-active-use-by-members"` means member organizations use it in practice. It is **not** CNCF-style maturity. Set `"in-active-use-by-members"` only when member usage is explicitly known. Nothing reported by a tool's authors derives it. The working group archives and removes entries by the rules in [MAINTAINING.md](MAINTAINING.md#removing-and-archiving-entries).
 - `license` — leave it out; landscape2 fetches it from GitHub. Set it only next to a `repo_url`, to override what GitHub reports (GitHub detects nothing or the wrong license). Without a `repo_url` the field is silently dropped and never renders. Never guess: when the license is unclear (no LICENSE file, custom terms, © notice without a grant, repo and website disagree), leave it out.
 
 ### Categories
