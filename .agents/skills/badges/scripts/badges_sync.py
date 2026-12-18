@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync badges/ and the two badge lists with the subcategories in data.yml.
 
-Expected state (AGENTS.md, section Badges):
+Expected state (MAINTAINING.md, section Categories):
 
 - one SVG in badges/ per unique subcategory name, filename = the logo slug
   of the name alone (parent category dropped, so a name used twice shares

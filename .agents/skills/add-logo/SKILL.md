@@ -5,7 +5,7 @@ description: Add or fix a tool's logo in the landscape — find the official mar
 
 # Add a logo
 
-Every `data.yml` item needs a `logo:` pointing to a file that exists under `logos/` (`AGENTS.md`, section `Logos`, covers the three locations, the naming and the accepted formats).
+Every `data.yml` item needs a `logo:` pointing to a file that exists under `logos/` (`CONTRIBUTING.md#logos` covers the three locations, the naming, the accepted formats and the organization-logo rule).
 
 ## Step 1 — check what already exists
 

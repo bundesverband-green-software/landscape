@@ -7,7 +7,7 @@ description: Add a tool to the landscape's data.yml, or check whether a candidat
 
 Repo: `bundesverband-green-software/landscape`. The proposal author is a stranger and the issue template is only a guide — **verify everything against the repository and flag inconsistencies instead of guessing.**
 
-Fit comes before fields. The landscape admits a tool only if it is Green Software related, publicly available and functional (minimum beta), and ships user docs plus methodology docs (prerequisites and detailed methodology requirement in `CONTRIBUTING.md`). A candidate missing one still gets its item built, but the gap goes into the Step 6 report: admitting it is a maintainer decision that the report flags. The item block's field rules live in `AGENTS.md`, section `Tool entries`.
+Fit comes before fields. For a tool submitted by its authors, the landscape admits it only if it is Green Software related, publicly available and functional (minimum beta), and ships user docs plus methodology docs (prerequisites and detailed methodology requirement in `CONTRIBUTING.md`). A candidate missing one still gets its item built, but the gap goes into the Step 6 report: admitting it is a maintainer decision that the report flags. For a tool the working group adds on its own initiative (bare URL/name), the test is whether it fills a hole in the tree (`MAINTAINING.md#admitting-a-tool`); report whether it does. The item block's field rules live in `CONTRIBUTING.md#tool-entries`.
 
 ## Step 1 — get the input
 
@@ -25,7 +25,7 @@ Parse the body by its `### Heading` sections. `_No response_` means empty.
 - GitHub repo: `gh repo view <owner/repo> --json name,description,homepageUrl,url,isArchived,licenseInfo`
 - Fetch the homepage and the repo README/docs to learn what the tool does.
 
-Nothing is curated in this mode (methodology, status), so every field is inferred: mark it as inferred in the Step 6 report and flag it for maintainer review; when the PR body asks a reviewer, name the maintainer (@handle).
+Nothing is curated in this mode (methodology, status), so every field is inferred: mark it as inferred in the Step 6 report and flag it for maintainer review; when the PR body asks a reviewer, name the maintainer (@handle). Also state in the report which hole in the tree the tool fills (`MAINTAINING.md#admitting-a-tool`) — an empty subcategory, a maintained replacement for a dead entry, or an uncovered data or method scope — or that it fills none.
 
 ## Step 2 — resolve categories against the current tree
 
@@ -47,7 +47,7 @@ for c in yaml.safe_load(open('data.yml'))['categories']:
 
 Match every proposed path to one in the tree. A path that exists is not a path that fits: the dump prints each subcategory's items, so compare the tool against the items already there before accepting a proposal's choice — a proposal names a category from the tool's purpose, and the entries in it may do something else. Pick the path that fits the tool **semantically best** as its primary location — that is where the `- item:` block is inserted. Every other resolved path becomes a `second_path` entry (`"Category / Subcategory"`), excluding the primary.
 
-A tool appears in **at most 2 categories in total** (primary plus its `second_path` entries). If the proposal selects more, keep the best-fitting ones and flag the rest for the user to decide.
+A tool appears in **at most 2 categories in total** (primary plus its `second_path` entries, `CONTRIBUTING.md#categories`). If the proposal selects more, keep the best-fitting ones and flag the rest for the user to decide.
 
 **Flag** any proposed category that:
 
@@ -78,7 +78,7 @@ What a proposal changes:
 - **`description`** — condense it from the proposal's description (issue) or the homepage/repo description (bare URL), stripping the markup. Methodology detail belongs in `extra.documentation_url` and the PR: studies and factors change, so a short statement at most.
 - **`project`** — `"archived"` when the status is "Deprecated / Archived" or the repo is archived. Nothing in a proposal derives `"in-active-use-by-members"`: set it only if explicitly known, and flag it.
 - **`logo`** — required by the schema, so an entry without it fails validation. Use the proposal's logo only if it is a usable file in `logos/`. Otherwise **do not insert the item**: run the `add-logo` skill first, then continue.
-- **`license`** — never set it from a guess. Follow AGENTS.md: only next to a `repo_url`, to override what GitHub reports. When the license is unclear (no LICENSE file, custom terms like a TERMS.md, a © notice without a grant, or repo and website disagree), set nothing and flag it.
+- **`license`** — never set it from a guess. Follow `CONTRIBUTING.md#tool-entries`: only next to a `repo_url`, to override what GitHub reports. When the license is unclear (no LICENSE file, custom terms like a TERMS.md, a © notice without a grant, or repo and website disagree), set nothing and flag it.
 
 ## Step 4 — methodology answers
 
