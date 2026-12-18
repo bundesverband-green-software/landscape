@@ -16,7 +16,7 @@ Tool landscape of the Bundesverband Green Software (<https://landscape.bundesver
 
 ## Tool entries (`data.yml`)
 
-An item is an `- item:` block inside a subcategory's `items:`. Every tool lives in exactly one category; `second_path` lists the other places it appears.
+An item is an `- item:` block inside a subcategory's `items:`. Every tool lives in exactly one category; `second_path` lists the other places it appears. A subcategory's items include entries whose `second_path` names it, so read both before stating what a subcategory holds.
 
 Required fields:
 
@@ -78,5 +78,5 @@ Local build and serve: see `## Local usage` in `CONTRIBUTING.md`.
 - `description` fields and docs are English; `guide.yml` mixes German and English — match the file you edit.
 - Work goes out as a branch plus PR: never commit on `main`, even locally.
 - New tools must meet the prerequisites and the methodology requirement in `CONTRIBUTING.md` — check them before an entry goes in, not after.
-- The PR template fits a new-tool PR only. Any other PR (link fix, logo, data fix) takes a short body.
+- The PR template fits a new-tool PR only. Any other PR (link fix, logo, data fix) takes a short body. Keep a new-tool PR short too: answer the template headings briefly, do not repeat a point across sections, and leave out headings that add nothing.
 - A PR that an issue reports ends with `Closes #<issue>` on its own last line, so the merge closes the issue.

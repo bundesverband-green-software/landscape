@@ -1,13 +1,13 @@
 ---
 name: add-tool
-description: Add a tool to the landscape's data.yml, either from a "Tool Proposal" GitHub issue (number or URL) or by researching a bare tool URL/name.
+description: Add a tool to the landscape's data.yml, or check whether a candidate fits the landscape and which category it belongs in, either from a "Tool Proposal" GitHub issue (number or URL) or a bare tool URL/name.
 ---
 
 # Add a tool from a proposal issue
 
 Repo: `bundesverband-green-software/landscape`. The proposal author is a stranger and the issue template is only a guide — **verify everything against the repository and flag inconsistencies instead of guessing.**
 
-Fit comes before fields. The landscape admits a tool only if it is Green Software related, publicly available and functional (minimum beta), and ships user docs plus methodology docs (prerequisites and detailed methodology requirement in `CONTRIBUTING.md`). A candidate missing one still gets its item built, but the gap goes into the Step 6 report: admitting it is the maintainer's call, not yours. The item block's field rules live in `AGENTS.md`, section `Tool entries`.
+Fit comes before fields. The landscape admits a tool only if it is Green Software related, publicly available and functional (minimum beta), and ships user docs plus methodology docs (prerequisites and detailed methodology requirement in `CONTRIBUTING.md`). A candidate missing one still gets its item built, but the gap goes into the Step 6 report: admitting it is a maintainer decision that the report flags. The item block's field rules live in `AGENTS.md`, section `Tool entries`.
 
 ## Step 1 — get the input
 
@@ -25,7 +25,7 @@ Parse the body by its `### Heading` sections. `_No response_` means empty.
 - GitHub repo: `gh repo view <owner/repo> --json name,description,homepageUrl,url,isArchived,licenseInfo`
 - Fetch the homepage and the repo README/docs to learn what the tool does.
 
-Nothing is curated in this mode (methodology, status), so every field is inferred: mark it as inferred in the Step 6 report, and say a maintainer should review the entry more carefully.
+Nothing is curated in this mode (methodology, status), so every field is inferred: mark it as inferred in the Step 6 report and flag it for maintainer review; when the PR body asks a reviewer, name the maintainer (@handle).
 
 ## Step 2 — resolve categories against the current tree
 
