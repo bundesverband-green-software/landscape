@@ -42,7 +42,9 @@ footer:
     github: https://github.com/bundesverband-green-software/
   logo: logos/bvgs/logo-bvgs.svg
   text: |
-    Copyright © 2025 Bundesverband Green Software
+    Data licensed under [CC0 1.0](https://github.com/bundesverband-green-software/landscape/blob/main/LICENSE).
+
+    The Bundesverband Green Software name and logo are trademarks of Bundesverband Green Software e.V. All other trademarks, names and logos, including those of the tools and organizations listed in this landscape, are the property of their respective owners. They are used for identification purposes only and do not imply any affiliation with, sponsorship by, or endorsement by Bundesverband Green Software e.V. or the respective owners.
 
 grid_items_size: large
 
