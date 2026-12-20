@@ -12,6 +12,7 @@ Working rules of the Arbeitskreis "Tools & Messverfahren" of Bundesverband Green
 - At least one review by a working-group member.
 - A PR that adds new content, deletes content, or changes a category, a scope definition, an entry's `project` status, or these rules stays open for at least one week before merge. Every working-group member can review it during that week. Small technical and textual fixes skip the waiting period.
 - All three `landscape2 validate` commands pass (see [CONTRIBUTING.md](CONTRIBUTING.md#validation)), and every `logo:` references an existing file.
+- The [one-week reminder workflow](.github/workflows/pr-wait-reminder.yml) comments on a PR after seven days and mentions the members in [`.github/maintainers.txt`](.github/maintainers.txt) who have not touched the PR yet. Update that list when working-group membership changes. The list is a file because not every working-group member is in the GitHub organization, so a team mention would not reach them.
 
 ## Removing and archiving entries
 
