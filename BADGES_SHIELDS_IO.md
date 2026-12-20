@@ -15,6 +15,7 @@
 - [![AI Benchmarks & Leaderboards](https://img.shields.io/badge/Green%20Software%20Landscape-AI%20Benchmarks%20%26%20Leaderboards-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Grid Carbon Intensity API Service](https://img.shields.io/badge/Green%20Software%20Landscape-Grid%20Carbon%20Intensity%20API%20Service-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![IT Emission Factors](https://img.shields.io/badge/Green%20Software%20Landscape-IT%20Emission%20Factors-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
+- [![Cloud & Hosting Data](https://img.shields.io/badge/Green%20Software%20Landscape-Cloud%20%26%20Hosting%20Data-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Modeling](https://img.shields.io/badge/Green%20Software%20Landscape-Modeling-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Automation](https://img.shields.io/badge/Green%20Software%20Landscape-Automation-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 - [![Company Footprint](https://img.shields.io/badge/Green%20Software%20Landscape-Company%20Footprint-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
