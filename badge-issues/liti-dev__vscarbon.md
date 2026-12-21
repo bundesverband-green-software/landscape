@@ -1,13 +1,12 @@
 # Add the Green Software Landscape badge to the README
 
-**Repo:** [liti-dev/vscarbon](https://github.com/liti-dev/vscarbon) · **Landscape entry:** VSCarbon · **Sub-category:** Carbon Awareness
+**Repo:** [liti-dev/vscarbon](https://github.com/liti-dev/vscarbon) · **Landscape entry:** VSCarbon · **Sub-category:** Carbon Awareness · **Template:** simplified
 
 ---
 
-Hi!
-The [Green Software Landscape](https://landscape.bundesverband-green-software.de) is an open-source directory of tools that help developers understand and reduce the environmental impact of software. We at the [Bundesverband Green Software](https://www.bundesverband-green-software.de/), a German non-profit association with more than 30 member companies, maintain it. The landscape data and site configuration live in the [bundesverband-green-software/landscape](https://github.com/bundesverband-green-software/landscape) repository.
+Hi! VSCarbon is listed in the [Green Software Landscape](https://landscape.bundesverband-green-software.de) under **Carbon Awareness**. It was added to the landscape in [landscape#39](https://github.com/bundesverband-green-software/landscape/pull/39).
 
-The landscape groups entries into categories so developers can find tools for specific sustainability tasks. A tool is listed when it fits one or more of those categories. Inclusion is a directory listing, not a certification or an assessment of a tool's impact. We list VSCarbon because it fits the **Carbon Awareness** sub-category and shows live grid carbon intensity and helps time energy-intensive tasks. It was added to the landscape in [landscape#39](https://github.com/bundesverband-green-software/landscape/pull/39).
+Inclusion in the landscape is a directory listing, not a certification or an assessment of a tool's impact. We list VSCarbon because it fits the **Carbon Awareness** sub-category and shows live grid carbon intensity and helps time energy-intensive tasks.
 
 We have started to offer badges, one for each landscape sub-category. The badge for **Carbon Awareness** links to the landscape, where readers can find VSCarbon and the other tools in this sub-category. Adding it to your README helps readers discover VSCarbon and the wider community building tools for software sustainability. We would be grateful if you included it. We suggest this badge:
 

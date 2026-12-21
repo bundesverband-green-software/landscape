@@ -1,13 +1,12 @@
 # Add the Green Software Landscape badge to the README
 
-**Repo:** [gwittebolle/claude-carbon](https://github.com/gwittebolle/claude-carbon) · **Landscape entry:** claude-carbon · **Sub-category:** AI Coding Agents
+**Repo:** [gwittebolle/claude-carbon](https://github.com/gwittebolle/claude-carbon) · **Landscape entry:** claude-carbon · **Sub-category:** AI Coding Agents · **Template:** simplified
 
 ---
 
-Hi!
-The [Green Software Landscape](https://landscape.bundesverband-green-software.de) is an open-source directory of tools that help developers understand and reduce the environmental impact of software. We at the [Bundesverband Green Software](https://www.bundesverband-green-software.de/), a German non-profit association with more than 30 member companies, maintain it. The landscape data and site configuration live in the [bundesverband-green-software/landscape](https://github.com/bundesverband-green-software/landscape) repository.
+Hi! claude-carbon is listed in the [Green Software Landscape](https://landscape.bundesverband-green-software.de) under **AI Coding Agents**. It was added to the landscape in [landscape#61](https://github.com/bundesverband-green-software/landscape/pull/61).
 
-The landscape groups entries into categories so developers can find tools for specific sustainability tasks. A tool is listed when it fits one or more of those categories. Inclusion is a directory listing, not a certification or an assessment of a tool's impact. We list claude-carbon because it fits the **AI Coding Agents** sub-category and estimates the CO2e of Claude Code sessions from token counts. It was added to the landscape in [landscape#61](https://github.com/bundesverband-green-software/landscape/pull/61).
+Inclusion in the landscape is a directory listing, not a certification or an assessment of a tool's impact. We list claude-carbon because it fits the **AI Coding Agents** sub-category and estimates the CO2e of Claude Code sessions from token counts.
 
 We have started to offer badges, one for each landscape sub-category. The badge for **AI Coding Agents** links to the landscape, where readers can find claude-carbon and the other tools in this sub-category. Adding it to your README helps readers discover claude-carbon and the wider community building tools for software sustainability. We would be grateful if you included it. We suggest this badge:
 

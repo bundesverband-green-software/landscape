@@ -1,6 +1,6 @@
 # Badge issue drafts
 
-74 drafts, one per GitHub repository in the landscape that has no badge yet.
+71 drafts, one per GitHub repository in the landscape that has no badge yet.
 
 After changing the template, regenerate the draft bodies with `python3 badge-issues/render_drafts.py`.
 
@@ -13,7 +13,6 @@ After changing the template, regenerate the draft bodies with `python3 badge-iss
 | [Boavizta/e-footprint](https://github.com/Boavizta/e-footprint) | e-footprint model | Modeling | — | full | [Boavizta__e-footprint.md](Boavizta__e-footprint.md) |
 | [Cambridge-Sustainable-Computing-Lab/Green-Algorithms-calculator](https://github.com/Cambridge-Sustainable-Computing-Lab/Green-Algorithms-calculator) | Green Algorithms Calculator | Planning & Calculation | AI Model Training, AI Inference | full | [Cambridge-Sustainable-Computing-Lab__Green-Algorithms-calculator.md](Cambridge-Sustainable-Computing-Lab__Green-Algorithms-calculator.md) |
 | [ColinIanKing/powerstat](https://github.com/ColinIanKing/powerstat) | Powerstat | Device Measurement | — | full | [ColinIanKing__powerstat.md](ColinIanKing__powerstat.md) |
-| [DigitalPebble/spruce](https://github.com/DigitalPebble/spruce) | SPRUCE | Public Cloud | — | full | [DigitalPebble__spruce.md](DigitalPebble__spruce.md) |
 | [FairCompute/energy-monitoring-tool](https://github.com/FairCompute/energy-monitoring-tool) | Energy Monitoring Tool | Process Metrics Exporter | Device Measurement, AI Model Training, Code Level Energy Measurement | full | [FairCompute__energy-monitoring-tool.md](FairCompute__energy-monitoring-tool.md) |
 | [FairwindsOps/goldilocks](https://github.com/FairwindsOps/goldilocks) | Goldilocks | Kubernetes | — | full | [FairwindsOps__goldilocks.md](FairwindsOps__goldilocks.md) |
 | [Green-Software-Foundation/carbon-aware-sdk](https://github.com/Green-Software-Foundation/carbon-aware-sdk) | Carbon Aware SDK | Carbon Awareness | — | Green Software Foundation variant | [Green-Software-Foundation__carbon-aware-sdk.md](Green-Software-Foundation__carbon-aware-sdk.md) |
@@ -46,8 +45,7 @@ After changing the template, regenerate the draft bodies with `python3 badge-iss
 | [green-kernel/powerletrics](https://github.com/green-kernel/powerletrics) | powerletrics | Process Metrics Exporter | — | simplified | [green-kernel__powerletrics.md](green-kernel__powerletrics.md) |
 | [green-kernel/procpower](https://github.com/green-kernel/procpower) | procpower | Process Metrics Exporter | — | simplified | [green-kernel__procpower.md](green-kernel__procpower.md) |
 | [guillermollopis/soma-ai-emission-factors](https://github.com/guillermollopis/soma-ai-emission-factors) | SAEF | AI Inference | — | full | [guillermollopis__soma-ai-emission-factors.md](guillermollopis__soma-ai-emission-factors.md) |
-| [gwittebolle/claude-carbon](https://github.com/gwittebolle/claude-carbon) | claude-carbon | AI Coding Agents | — | full | [gwittebolle__claude-carbon.md](gwittebolle__claude-carbon.md) |
-| [hitabisgmbh/oaklean](https://github.com/hitabisgmbh/oaklean) | oaklean | Code Level Energy Measurement | — | simplified | [hitabisgmbh__oaklean.md](hitabisgmbh__oaklean.md) |
+| [gwittebolle/claude-carbon](https://github.com/gwittebolle/claude-carbon) | claude-carbon | AI Coding Agents | — | simplified | [gwittebolle__claude-carbon.md](gwittebolle__claude-carbon.md) |
 | [hubblo-org/scaphandre](https://github.com/hubblo-org/scaphandre) | Scaphandre | Bare-Metal & Host Level | — | full | [hubblo-org__scaphandre.md](hubblo-org__scaphandre.md) |
 | [huggingface/AIEnergyScore](https://github.com/huggingface/AIEnergyScore) | AI Energy Score | AI Benchmarks & Leaderboards | — | full | [huggingface__AIEnergyScore.md](huggingface__AIEnergyScore.md) |
 | [huggingface/optimum-benchmark](https://github.com/huggingface/optimum-benchmark) | LLM-Perf Leaderboard | AI Benchmarks & Leaderboards | — | full | [huggingface__optimum-benchmark.md](huggingface__optimum-benchmark.md) |
@@ -59,7 +57,7 @@ After changing the template, regenerate the draft bodies with `python3 badge-iss
 | [kleis-technology/cloud-assess](https://github.com/kleis-technology/cloud-assess) | Cloud Assess | Public Cloud | — | full | [kleis-technology__cloud-assess.md](kleis-technology__cloud-assess.md) |
 | [kube-green/kube-green](https://github.com/kube-green/kube-green) | kube-green | Kubernetes | — | full | [kube-green__kube-green.md](kube-green__kube-green.md) |
 | [kubernetes-sigs/karpenter](https://github.com/kubernetes-sigs/karpenter) | Karpenter | Kubernetes | — | full | [kubernetes-sigs__karpenter.md](kubernetes-sigs__karpenter.md) |
-| [liti-dev/vscarbon](https://github.com/liti-dev/vscarbon) | VSCarbon | Carbon Awareness | — | full | [liti-dev__vscarbon.md](liti-dev__vscarbon.md) |
+| [liti-dev/vscarbon](https://github.com/liti-dev/vscarbon) | VSCarbon | Carbon Awareness | — | simplified | [liti-dev__vscarbon.md](liti-dev__vscarbon.md) |
 | [marmelab/greenframe-cli](https://github.com/marmelab/greenframe-cli) | GreenFrame | Scenario Measurement | Website Carbon Estimation | full | [marmelab__greenframe-cli.md](marmelab__greenframe-cli.md) |
 | [ml-energy/leaderboard](https://github.com/ml-energy/leaderboard) | ML.ENERGY Leaderboard | AI Benchmarks & Leaderboards | — | full | [ml-energy__leaderboard.md](ml-energy__leaderboard.md) |
 | [ml-energy/zeus](https://github.com/ml-energy/zeus) | ZEUS | AI Model Training | — | full | [ml-energy__zeus.md](ml-energy__zeus.md) |
@@ -67,7 +65,6 @@ After changing the template, regenerate the draft bodies with `python3 badge-iss
 | [mlco2/ecologits](https://github.com/mlco2/ecologits) | EcoLogits | AI Inference | — | full | [mlco2__ecologits.md](mlco2__ecologits.md) |
 | [mlco2/impact](https://github.com/mlco2/impact) | ML CO2 Impact | AI Model Training | — | full | [mlco2__impact.md](mlco2__impact.md) |
 | [msg-systems/jpowermonitor](https://github.com/msg-systems/jpowermonitor) | jPowerMonitor | Code Level Energy Measurement | — | full | [msg-systems__jpowermonitor.md](msg-systems__jpowermonitor.md) |
-| [neuland/tokendashboard](https://github.com/neuland/tokendashboard) | Token & CO2 Dashboard | AI Usage Reporting | AI Coding Agents | simplified | [neuland__tokendashboard.md](neuland__tokendashboard.md) |
 | [powdroid-project/powdroid](https://github.com/powdroid-project/powdroid) | PowDroid | Mobile Application | — | full | [powdroid-project__powdroid.md](powdroid-project__powdroid.md) |
 | [powerapi-ng/powerapi](https://github.com/powerapi-ng/powerapi) | PowerAPI | Process Metrics Exporter | — | full | [powerapi-ng__powerapi.md](powerapi-ng__powerapi.md) |
 | [powerapi-ng/pyRAPL](https://github.com/powerapi-ng/pyRAPL) | PyRAPL | Code Level Energy Measurement | — | full | [powerapi-ng__pyRAPL.md](powerapi-ng__pyRAPL.md) |
@@ -86,6 +83,9 @@ After changing the template, regenerate the draft bodies with `python3 badge-iss
 | Repo | Landscape entry | Reason |
 |---|---|---|
 | [DigitalPebble/aspen](https://github.com/DigitalPebble/aspen) | Aspen | badge already in README |
+| [DigitalPebble/spruce](https://github.com/DigitalPebble/spruce) | SPRUCE | badge already in README |
 | [green-coding-solutions/cloud-energy](https://github.com/green-coding-solutions/cloud-energy) | Cloud Energy | badge already in README |
 | [green-coding-solutions/eco-ci-energy-estimation](https://github.com/green-coding-solutions/eco-ci-energy-estimation) | Eco CI | badge already in README |
 | [green-coding-solutions/green-metrics-tool](https://github.com/green-coding-solutions/green-metrics-tool) | Green Metrics Tool | badge already in README |
+| [hitabisgmbh/oaklean](https://github.com/hitabisgmbh/oaklean) | oaklean | badge already in README |
+| [neuland/tokendashboard](https://github.com/neuland/tokendashboard) | Token & CO2 Dashboard | badge already in README |

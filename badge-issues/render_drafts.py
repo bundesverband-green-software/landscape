@@ -12,7 +12,6 @@ BENEFITS = {
     'Boavizta__e-footprint': 'models the environmental impact of digital services',
     'Cambridge-Sustainable-Computing-Lab__Green-Algorithms-calculator': 'estimates the carbon footprint of computational tasks',
     'ColinIanKing__powerstat': 'measures machine power consumption',
-    'DigitalPebble__spruce': 'helps estimate the environmental impact of cloud usage',
     'FairCompute__energy-monitoring-tool': 'tracks the energy consumption of software at process level',
     'FairwindsOps__goldilocks': 'helps set resource requests and limits for Kubernetes workloads',
     'Green-Software-Foundation__carbon-aware-sdk': 'helps developers build applications that shift workloads to cleaner electricity',
@@ -45,7 +44,6 @@ BENEFITS = {
     'green-kernel__procpower': 'exposes per-PID runtime, I/O, and energy-related statistics on Linux',
     'guillermollopis__soma-ai-emission-factors': 'provides carbon, energy and water emission factors per million AI inference tokens',
     'gwittebolle__claude-carbon': 'estimates the CO2e of Claude Code sessions from token counts',
-    'hitabisgmbh__oaklean': 'helps analyze and optimize the energy efficiency of Node.js applications',
     'hubblo-org__scaphandre': 'monitors energy consumption metrics for bare metal hosts and QEMU/KVM virtual machines',
     'huggingface__AIEnergyScore': 'rates AI models by GPU energy consumption and energy efficiency',
     'huggingface__optimum-benchmark': 'ranks large language models by inference performance and energy consumption',
@@ -66,7 +64,6 @@ BENEFITS = {
     'mlco2__ecologits': 'tracks the energy consumption and environmental impacts of generative AI models used through APIs',
     'mlco2__impact': 'estimates the carbon footprint of machine learning computations',
     'msg-systems__jpowermonitor': 'measures energy consumption in Java tests and applications',
-    'neuland__tokendashboard': 'collects token consumption across AI coding agents and estimates associated carbon emissions and API cost',
     'powdroid-project__powdroid': 'measures the power consumption of Android applications',
     'powerapi-ng__powerapi': 'helps build software-defined power meters',
     'powerapi-ng__pyRAPL': 'measures the energy consumption of Python code using Intel RAPL',
@@ -146,7 +143,7 @@ def full_listing_para(tool, cat, benefit, seconds, added):
     return p
 
 files = sorted(str(p) for p in BASE.glob('*.md') if p.name not in ('README.md', 'landscape-issue-draft.md'))
-assert len(files) == 74, len(files)
+assert len(files) == 71, len(files)
 assert set(BENEFITS) == {pathlib.Path(f).stem for f in files}, (set(BENEFITS) ^ {pathlib.Path(f).stem for f in files})
 
 bodies = {}
@@ -156,7 +153,7 @@ for f in files:
     header, oldbody = old.split('\n\n---\n\n', 1)
     m = re.search(r'\*\*Landscape entry:\*\* (.*?) · \*\*Sub-category:\*\* (.*?)(?: ·|$)', header)
     tool, cat = m.group(1), m.group(2)
-    variant = 'gsf' if 'Green Software Foundation variant' in header else ('member' if 'simplified (member organization)' in header else 'full')
+    variant = 'gsf' if 'Green Software Foundation variant' in header else ('member' if '**Template:** simplified' in header else 'full')
 
     badge_lines = [l for l in oldbody.splitlines() if l.strip().startswith('[![Green Software Landscape:')]
     assert len(badge_lines) == 3, (f, badge_lines)
