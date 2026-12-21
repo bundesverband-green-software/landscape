@@ -4,17 +4,16 @@
 
 ---
 
-Hi! Firefox Power Profiler is listed in the [Green Software Landscape](https://landscape.bundesverband-green-software.de), a directory of relevant Green Software tools categorized into a landscape. It is run by the [Bundesverband Green Software](https://www.bundesverband-green-software.de/), a German NGO with currently over 30 member companies. The landscape itself is open source: [bundesverband-green-software/landscape](https://github.com/bundesverband-green-software/landscape).
+Hi!
+The [Green Software Landscape](https://landscape.bundesverband-green-software.de) is an open-source directory of tools that help developers understand and reduce the environmental impact of software. We at the [Bundesverband Green Software](https://www.bundesverband-green-software.de/), a German non-profit association with more than 30 member companies, maintain it. The landscape data and site configuration live in the [bundesverband-green-software/landscape](https://github.com/bundesverband-green-software/landscape) repository.
 
-Our mission with the landscape is to provide more transparency and an overview for developers interested in sustainability. We list Firefox Power Profiler because we believe it is a valuable addition to the community. That does not depend on the badge: we will keep listing your tool either way.
+The landscape groups entries into categories so developers can find tools for specific sustainability tasks. A tool is listed when it fits one or more of those categories. Inclusion is a directory listing, not a certification or an assessment of a tool's impact. We list Firefox Power Profiler because it fits the **Website Analysis** sub-category and profiles the power consumption of websites in Firefox.
 
-We recently started to provide badges, one per sub-category of the landscape. Firefox Power Profiler would fit **Website Analysis**.
+We have started to offer badges, one for each landscape sub-category. The badge for **Website Analysis** links to the landscape, where readers can find Firefox Power Profiler and the other tools in this sub-category. Adding it to your README helps readers discover Firefox Power Profiler and the wider community building tools for software sustainability. We would be grateful if you included it. We suggest this badge:
 
 [![Green Software Landscape: Website Analysis](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/website-analysis.svg)](https://landscape.bundesverband-green-software.de)
 
-If you add the badge to your README, you show your commitment to sustainability, and you help us draw attention to the active community of developers building these tools. We would be very happy about it.
-
-To show it in your README, copy either line:
+To add it to your README, copy either Markdown line:
 
 Badge hosted in our repo ([list of all badges](https://github.com/bundesverband-green-software/landscape/blob/main/BADGES.md)):
 
@@ -28,4 +27,4 @@ Via shields.io ([list of all shields.io badges](https://github.com/bundesverband
 [![Green Software Landscape: Website Analysis](https://img.shields.io/badge/Green%20Software%20Landscape-Website%20Analysis-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 ```
 
-No obligation — close this if you would rather not carry the badge. Suggestions on how to make the badge more useful or more net-positive for maintainers are very welcome.
+Adding the badge is optional. If you prefer not to include it, close this issue. We will keep listing Firefox Power Profiler whether or not you add a badge. Suggestions for making the badge more useful to maintainers are very welcome.

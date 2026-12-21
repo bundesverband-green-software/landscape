@@ -11,22 +11,21 @@ We started providing badges a few days ago, one per sub-category: GitHub-hosted 
 
 ## Template
 
-Each issue uses the **primary** sub-category of the landscape entry for the preview and the snippets. The other sub-categories of the entry (from `second_path`) are mentioned in one sentence, since other badges fit as well.
+Each issue uses the **primary** sub-category of the landscape entry for the preview and the snippets. The other sub-categories of the entry (from `second_path`) are mentioned in one sentence, since other badges fit as well. A short clause from the landscape description of each tool says what the tool does.
 
 Example: CodeCarbon
 
 ````markdown
-Hi! CodeCarbon is listed in the [Green Software Landscape](https://landscape.bundesverband-green-software.de), a directory of relevant Green Software tools categorized into a landscape. It is run by the [Bundesverband Green Software](https://www.bundesverband-green-software.de/), a German NGO with currently over 30 member companies. The landscape itself is open source: [bundesverband-green-software/landscape](https://github.com/bundesverband-green-software/landscape).
+Hi!
+The [Green Software Landscape](https://landscape.bundesverband-green-software.de) is an open-source directory of tools that help developers understand and reduce the environmental impact of software. We at the [Bundesverband Green Software](https://www.bundesverband-green-software.de/), a German non-profit association with more than 30 member companies, maintain it. The landscape data and site configuration live in the [bundesverband-green-software/landscape](https://github.com/bundesverband-green-software/landscape) repository.
 
-Our mission with the landscape is to provide more transparency and an overview for developers interested in sustainability. We list CodeCarbon because we believe it is a valuable addition to the community. That does not depend on the badge: we will keep listing your tool either way.
+The landscape groups entries into categories so developers can find tools for specific sustainability tasks. A tool is listed when it fits one or more of those categories. Inclusion is a directory listing, not a certification or an assessment of a tool's impact. We list CodeCarbon because it fits the **Code Level Energy Measurement** sub-category and can help developers measure and track the carbon emissions of compute-intensive code.
 
-We recently started to provide badges, one per sub-category of the landscape. CodeCarbon would fit **Code Level Energy Measurement**. It is also listed under **AI Model Training** and **Device Measurement**, so other badges may fit as well.
+We have started to offer badges, one for each landscape sub-category. The badge for **Code Level Energy Measurement** links to the landscape, where readers can find CodeCarbon and the other tools in this sub-category. Adding it to your README helps readers discover CodeCarbon and the wider community building tools for software sustainability. We would be grateful if you included it. We suggest this badge:
 
 [![Green Software Landscape: Code Level Energy Measurement](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/code-level-energy-measurement.svg)](https://landscape.bundesverband-green-software.de)
 
-If you add the badge to your README, you show your commitment to sustainability, and you help us draw attention to the active community of developers building these tools. We would be very happy about it.
-
-To show it in your README, copy either line:
+To add it to your README, copy either Markdown line:
 
 Badge hosted in our repo ([list of all badges](https://github.com/bundesverband-green-software/landscape/blob/main/BADGES.md)):
 
@@ -40,16 +39,16 @@ Via shields.io ([list of all shields.io badges](https://github.com/bundesverband
 [![Green Software Landscape: Code Level Energy Measurement](https://img.shields.io/badge/Green%20Software%20Landscape-Code%20Level%20Energy%20Measurement-grey?labelColor=rgb%283%2C150%2C69%29)](https://landscape.bundesverband-green-software.de)
 ```
 
-No obligation — close this if you would rather not carry the badge. Suggestions on how to make the badge more useful or more net-positive for maintainers are very welcome.
+Adding the badge is optional. If you prefer not to include it, close this issue. We will keep listing CodeCarbon whether or not you add a badge. Suggestions for making the badge more useful to maintainers are very welcome.
 ````
 
-For projects of the Green Software Foundation (`if`, `if-carmen`, `carbon-aware-sdk`) the mission sentence is replaced, because they maintain [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software), one of the sources of inspiration for the landscape:
+For projects of the Green Software Foundation (`if`, `if-carmen`, `carbon-aware-sdk`) an acknowledgment paragraph is added after the introduction, because they maintain [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software), one of the sources of inspiration for the landscape:
 
 > We know the Green Software Foundation's [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) list and took it as one of our sources of inspiration for the landscape — thank you for maintaining it. The landscape is meant to give an easy to consume, visualised overview of the green software ecosystem.
 
 For member organizations and organizations close to the Bundesverband the introduction is dropped and a simplified template is used: green-coding-solutions, green-kernel, neuland, bluehands, envite-consulting, hitabisgmbh, RETIT. That is 9 of the 70 drafts.
 
-One exception: for `caas-team/GoKubeDownscaler` the badge was already offered in [#80](https://github.com/bundesverband-green-software/landscape/pull/80) and the maintainer agreed to add it, so that issue links the pull request and leaves out the closing "No obligation" line.
+One exception: for `caas-team/GoKubeDownscaler` the badge was already offered in [#80](https://github.com/bundesverband-green-software/landscape/pull/80) and the maintainer agreed to add it, so that issue links the pull request and leaves out the closing optional line.
 
 ## Before posting
 

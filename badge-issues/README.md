@@ -2,6 +2,8 @@
 
 70 drafts, one per GitHub repository in the landscape that has no badge yet.
 
+After changing the template, regenerate the draft bodies with `python3 badge-issues/render_drafts.py`.
+
 | Repo | Landscape entry | Sub-category | Other sub-categories | Template | Draft |
 |---|---|---|---|---|---|
 | [AxaFrance/dailyclean](https://github.com/AxaFrance/dailyclean) | DailyClean | Kubernetes | — | full | [AxaFrance__dailyclean.md](AxaFrance__dailyclean.md) |
@@ -14,9 +16,9 @@
 | [DigitalPebble/spruce](https://github.com/DigitalPebble/spruce) | SPRUCE | Public Cloud | — | full | [DigitalPebble__spruce.md](DigitalPebble__spruce.md) |
 | [FairCompute/energy-monitoring-tool](https://github.com/FairCompute/energy-monitoring-tool) | Energy Monitoring Tool | Process Metrics Exporter | Device Measurement, AI Model Training, Code Level Energy Measurement | full | [FairCompute__energy-monitoring-tool.md](FairCompute__energy-monitoring-tool.md) |
 | [FairwindsOps/goldilocks](https://github.com/FairwindsOps/goldilocks) | Goldilocks | Kubernetes | — | full | [FairwindsOps__goldilocks.md](FairwindsOps__goldilocks.md) |
-| [Green-Software-Foundation/carbon-aware-sdk](https://github.com/Green-Software-Foundation/carbon-aware-sdk) | Carbon Aware SDK | Carbon Awareness | — | simplified | [Green-Software-Foundation__carbon-aware-sdk.md](Green-Software-Foundation__carbon-aware-sdk.md) |
-| [Green-Software-Foundation/if](https://github.com/Green-Software-Foundation/if) | Impact Framework | Modeling | Planning & Calculation | simplified | [Green-Software-Foundation__if.md](Green-Software-Foundation__if.md) |
-| [Green-Software-Foundation/if-carmen](https://github.com/Green-Software-Foundation/if-carmen) | Carbon Measurement Engine (Carmen) | Public Cloud | Kubernetes | simplified | [Green-Software-Foundation__if-carmen.md](Green-Software-Foundation__if-carmen.md) |
+| [Green-Software-Foundation/carbon-aware-sdk](https://github.com/Green-Software-Foundation/carbon-aware-sdk) | Carbon Aware SDK | Carbon Awareness | — | Green Software Foundation variant | [Green-Software-Foundation__carbon-aware-sdk.md](Green-Software-Foundation__carbon-aware-sdk.md) |
+| [Green-Software-Foundation/if](https://github.com/Green-Software-Foundation/if) | Impact Framework | Modeling | Planning & Calculation | Green Software Foundation variant | [Green-Software-Foundation__if.md](Green-Software-Foundation__if.md) |
+| [Green-Software-Foundation/if-carmen](https://github.com/Green-Software-Foundation/if-carmen) | Carbon Measurement Engine (Carmen) | Public Cloud | Kubernetes | Green Software Foundation variant | [Green-Software-Foundation__if-carmen.md](Green-Software-Foundation__if-carmen.md) |
 | [GreenAI-Uppa/AIPowerMeter](https://github.com/GreenAI-Uppa/AIPowerMeter) | AI Power Meter | AI Model Training | — | full | [GreenAI-Uppa__AIPowerMeter.md](GreenAI-Uppa__AIPowerMeter.md) |
 | [Helmholtz-AI-Energy/perun](https://github.com/Helmholtz-AI-Energy/perun) | perun | Code Level Energy Measurement | Device Measurement | full | [Helmholtz-AI-Energy__perun.md](Helmholtz-AI-Energy__perun.md) |
 | [PrunaAI/pruna](https://github.com/PrunaAI/pruna) | Pruna AI | Artificial Intelligence | — | full | [PrunaAI__pruna.md](PrunaAI__pruna.md) |
