@@ -71,6 +71,7 @@ A tool appears in **at most 2 categories in total** (primary plus its `second_pa
               - "<Category / Subcategory>"
             extra:
               documentation_url: <docs/methodology URL>
+              blog_url: <the tool's blog URL, only if it has one>
 ```
 
 What a proposal changes:
@@ -79,6 +80,7 @@ What a proposal changes:
 - **`project`** — `"archived"` when the status is "Deprecated / Archived" or the repo is archived. Nothing in a proposal derives `"in-active-use-by-members"`: set it only if explicitly known, and flag it.
 - **`logo`** — required by the schema, so an entry without it fails validation. Use the proposal's logo only if it is a usable file in `logos/`. Otherwise **do not insert the item**: run the `add-logo` skill first, then continue.
 - **`license`** — never set it from a guess. Follow AGENTS.md: only next to a `repo_url`, to override what GitHub reports. When the license is unclear (no LICENSE file, custom terms like a TERMS.md, a © notice without a grant, or repo and website disagree), set nothing and flag it.
+- **`extra.blog_url`** — the tool's own blog, checked for a live page with posts (an `/blog` path that only redirects to a homepage or a 200 SPA fallback is not one). A vendor/org blog goes only on the organization's single main project item (Green Metrics Tool for Green Coding, BoaviztAPI for Boavizta), never on every product.
 
 ## Step 4 — methodology answers
 
