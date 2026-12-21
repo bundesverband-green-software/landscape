@@ -4,9 +4,9 @@ We started providing badges a few days ago, one per sub-category: GitHub-hosted 
 
 ## Scope
 
-- 87 landscape entries link a repository. That leaves 73 distinct GitHub repositories after dropping 11 archived entries, one repository that is not on GitHub (Perf, kernel.org), and after collapsing entries that share a repository (WebNRG → `green-metrics-tool`, Green Algorithms Calculator (AI) → Green Algorithms Calculator).
-- 3 repositories already carry the badge and are skipped: `green-metrics-tool`, `eco-ci-energy-estimation`, `cloud-energy`.
-- 70 issues remain. Drafts and the repository table: branch [`badge-issue-drafts`](https://github.com/bundesverband-green-software/landscape/tree/badge-issue-drafts/badge-issues), the table is in its `README.md`.
+- 92 landscape entries link a repository. That leaves 78 distinct GitHub repositories after dropping 10 archived entries, two repositories that are not on GitHub (Perf, kernel.org; FreeIPMI, savannah.gnu.org), and after collapsing entries that share a repository (WebNRG → `green-metrics-tool`, Green Algorithms Calculator (AI) → Green Algorithms Calculator).
+- 4 repositories already carry the badge and are skipped: `green-metrics-tool`, `eco-ci-energy-estimation`, `cloud-energy`, `DigitalPebble/aspen`.
+- 74 issues remain. Drafts and the repository table: branch [`badge-issue-drafts`](https://github.com/bundesverband-green-software/landscape/tree/badge-issue-drafts/badge-issues), the table is in its `README.md`.
 - Every README was fetched and searched for `bundesverband-green-software` and `Green%20Software%20Landscape`. No other repository has it.
 
 ## Template
@@ -46,7 +46,7 @@ For projects of the Green Software Foundation (`if`, `if-carmen`, `carbon-aware-
 
 > We know the Green Software Foundation's [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software) list and took it as one of our sources of inspiration for the landscape — thank you for maintaining it. The landscape is meant to give an easy to consume, visualised overview of the green software ecosystem.
 
-For member organizations and organizations close to the Bundesverband the introduction is dropped and a simplified template is used: green-coding-solutions, green-kernel, neuland, bluehands, envite-consulting, hitabisgmbh, RETIT. That is 9 of the 70 drafts.
+For member organizations and organizations close to the Bundesverband the introduction is dropped and a simplified template is used: green-coding-solutions, green-kernel, neuland, bluehands, envite-consulting, hitabisgmbh, RETIT. That is 9 of the 74 drafts.
 
 One exception: for `caas-team/GoKubeDownscaler` the badge was already offered in [#80](https://github.com/bundesverband-green-software/landscape/pull/80) and the maintainer agreed to add it, so that issue links the pull request and leaves out the closing optional line.
 
@@ -59,5 +59,5 @@ One exception: for `caas-team/GoKubeDownscaler` the badge was already offered in
 
 @ArneTR @KollinFreise @glatzg @saboehme @hagemic
 
-What do you think about this approach? Is it ok to open 70 issues just to propose to add our badge to their repository?
+What do you think about this approach? Is it ok to open 74 issues just to propose to add our badge to their repository?
 Also let me know, if you have feedback to the template.

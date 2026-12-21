@@ -27,13 +27,13 @@ BENEFITS = {
     'S2-group__experiment-runner': 'automates measurement-based experiments across platforms',
     'ScottLogic__sl-tech-carbon-estimator': 'gives a high-level overview of possible carbon impact areas in an IT estate',
     'aknostic__keit': 'adds grid carbon intensity and embodied carbon to Kepler energy data',
+    'alumet-dev__alumet': 'collects energy and resource metrics and attributes consumption to processes, containers and jobs',
     'bluehands__Carbon-Aware-Computing': 'provides real-time and forecast carbon intensity data for European countries',
     'bluehands__Website-Carbon-Meter': 'tracks the carbon emissions of a website as live metrics',
     'borisruf__carbon-footprint-modeling-tool': 'helps create, share, and compare carbon footprint scenarios',
     'caas-team__GoKubeDownscaler': 'scales Kubernetes workloads down during off-hours to reduce energy consumption and cost',
     'ceems-dev__ceems': 'provides energy and emissions metrics for HPC, VM, and container workloads',
     'cnumr__GreenIT-Analysis': 'analyzes websites for green IT best practices',
-    'eco-infra__ecoinfra': 'helps predict, assess, and reduce the environmental impact of cloud infrastructure',
     'elevated-systems__compute-gardener-scheduler': 'schedules Kubernetes pods based on real-time carbon intensity and electricity pricing',
     'envite-consulting__camunda-carbon-reductor': 'helps optimize business processes to reduce carbon emissions',
     'fenrus75__powertop': 'diagnoses power consumption and power management issues on Linux',
@@ -43,6 +43,7 @@ BENEFITS = {
     'green-coding-solutions__hog': 'monitors the power consumption of desktop applications',
     'green-kernel__powerletrics': 'monitors process-level power consumption on Linux',
     'green-kernel__procpower': 'exposes per-PID runtime, I/O, and energy-related statistics on Linux',
+    'guillermollopis__soma-ai-emission-factors': 'provides carbon, energy and water emission factors per million AI inference tokens',
     'gwittebolle__claude-carbon': 'estimates the CO2e of Claude Code sessions from token counts',
     'hitabisgmbh__oaklean': 'helps analyze and optimize the energy efficiency of Node.js applications',
     'hubblo-org__scaphandre': 'monitors energy consumption metrics for bare metal hosts and QEMU/KVM virtual machines',
@@ -51,6 +52,8 @@ BENEFITS = {
     'intel__pcm': 'monitors performance and energy metrics for Intel processors',
     'joular__joularjx': 'monitors software power consumption at the source code level',
     'joular__powerjoular': 'monitors real-time power consumption of software and hardware components',
+    'joule-profiler__joule-profiler': 'profiles the energy of a Linux program and splits the run into named phases',
+    'KernelTuner__kernel_tuner': 'auto-tunes GPU kernels for speed or energy',
     'kedacore__keda': 'scales applications based on event metrics from various sources',
     'kleis-technology__cloud-assess': 'automates the assessment of the environmental impacts of cloud services',
     'kube-green__kube-green': 'reduces the CO2 footprint by shutting down idle Kubernetes resources',
@@ -74,6 +77,7 @@ BENEFITS = {
     'thegreenwebfoundation__co2.js': 'estimates the carbon emissions of websites and web applications',
     'thegreenwebfoundation__grid-aware-websites': 'helps websites adapt to the carbon intensity of the electricity grid',
     'thegreenwebfoundation__grid-intensity-go': 'provides access to carbon intensity data from various sources',
+    'tidegap__tidegap': "queues an AI agent's non-urgent tasks and runs them at the cleanest grid hour before the deadline",
     'wattwisegames__watt-wiser': 'estimates and benchmarks software energy consumption on Linux, macOS, and Windows',
 }
 
@@ -142,7 +146,7 @@ def full_listing_para(tool, cat, benefit, seconds, added):
     return p
 
 files = sorted(str(p) for p in BASE.glob('*.md') if p.name not in ('README.md', 'landscape-issue-draft.md'))
-assert len(files) == 70, len(files)
+assert len(files) == 74, len(files)
 assert set(BENEFITS) == {pathlib.Path(f).stem for f in files}, (set(BENEFITS) ^ {pathlib.Path(f).stem for f in files})
 
 bodies = {}
