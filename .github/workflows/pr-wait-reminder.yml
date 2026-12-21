@@ -1,0 +1,104 @@
+# Reminds the working group once a PR is past the one-week review period in
+# MAINTAINING.md. Each eligible PR gets one comment. A hidden marker in
+# the bot's comment prevents repeats on later runs. The comment mentions only
+# maintainers in .github/maintainers.txt who have not authored, commented on,
+# reviewed, or reacted to the PR yet. PRs that do not need the waiting period
+# are typically merged before seven days, so no label exemption is needed.
+name: PR one-week reminder
+
+on:
+  schedule:
+    # Daily 06:00 UTC. The wait starts at PR creation, so the reminder lands on
+    # day 7 or 8 rather than at the exact hour.
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: pr-wait-reminder
+  cancel-in-progress: false
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comment on PRs open for at least seven days
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          shopt -s inherit_errexit
+
+          fetch_all() {
+            gh api --paginate --slurp "$1" | jq -c '[.[][]?]'
+          }
+
+          active_users() {
+            local number=$1 author=$2 comments=$3
+            local reviews review_comments body_reactions ids id
+            reviews=$(fetch_all "repos/$GITHUB_REPOSITORY/pulls/$number/reviews")
+            review_comments=$(fetch_all "repos/$GITHUB_REPOSITORY/pulls/$number/comments")
+            body_reactions=$(fetch_all "repos/$GITHUB_REPOSITORY/issues/$number/reactions")
+            {
+              echo "$author"
+              jq -r '.[].user.login // empty' <<<"$comments"
+              jq -r '.[].user.login // empty' <<<"$reviews"
+              jq -r '.[].user.login // empty' <<<"$review_comments"
+              jq -r '.[].user.login // empty' <<<"$body_reactions"
+              ids=$(jq -r '.[].id' <<<"$comments")
+              for id in $ids; do
+                fetch_all "repos/$GITHUB_REPOSITORY/issues/comments/$id/reactions" |
+                  jq -r '.[].user.login // empty'
+              done
+              ids=$(jq -r '.[].id' <<<"$review_comments")
+              for id in $ids; do
+                fetch_all "repos/$GITHUB_REPOSITORY/pulls/comments/$id/reactions" |
+                  jq -r '.[].user.login // empty'
+              done
+            } | sort -u
+          }
+
+          gh pr list --state open --limit 100 \
+            --json number,createdAt,author \
+            --jq '.[] | "\(.number) \(.createdAt) \(.author.login)"' |
+          while read -r number created author; do
+            age_days=$(( ( $(date -u +%s) - $(date -u -d "$created" +%s) ) / 86400 ))
+            if [ "$age_days" -lt 7 ]; then
+              continue
+            fi
+
+            comments=$(fetch_all "repos/$GITHUB_REPOSITORY/issues/$number/comments")
+            if jq -e 'any(.[]; .user.login == "github-actions[bot]" and (.body // "" | contains("<!-- pr-week-reminder -->")))' \
+              <<<"$comments" >/dev/null; then
+              continue
+            fi
+
+            active=$(active_users "$number" "$author" "$comments")
+            mentions=""
+            while read -r login; do
+              if ! grep -qxF "$login" <<<"$active"; then
+                mentions="$mentions@$login "
+              fi
+            done < <(grep -v '^$' .github/maintainers.txt)
+            mentions=${mentions% }
+
+            if [ -n "$mentions" ]; then
+              request="$mentions: please review and merge it unless something still needs changing."
+            else
+              request="Please review and merge it unless something still needs changing."
+            fi
+
+            gh pr comment "$number" --body "$(cat <<EOF
+          The one-week waiting period for this PR is over. $request
+
+          Rule for the waiting period: ${{ github.server_url }}/${{ github.repository }}/blob/main/MAINTAINING.md#review-and-merge
+
+          <!-- pr-week-reminder -->
+          EOF
+          )"
+          done
