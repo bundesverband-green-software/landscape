@@ -82,7 +82,7 @@ categories:
           Messung, Berechnung, Berichterstattung und Optimierung der Umweltwirkung von KI-Systemen.
           - AI Model Training: Tools, die Energie und CO₂ von Trainingsläufen messen oder verfolgen, etwa über Hardware-, Leistungs- oder Temperaturdaten.
           - AI Inference: Tools, die die Wirkung einzelner Inferenzanfragen oder Tokens messen oder schätzen, über Proxy-, SDK- oder API-Telemetrie, Instrumentierung pro Aufruf oder die Messung eines einzelnen Prompts.
-          - AI Footprint Calculation: Rechner, Simulatoren und Emissionsfaktor-Datensätze, die den Fußabdruck von KI aus Eingabewerten schätzen. Diese Tools messen keine laufenden Systeme. KI-spezifische Inferenzfaktoren stehen hier und nicht unter "IT Emission Factors".
+          - AI Footprint Calculation: Rechner, Simulatoren und Emissionsfaktor-Datensätze, die den Fußabdruck von KI aus Eingabewerten schätzen. Diese Tools messen keine laufenden Systeme. Der Rechner oder Datensatz ist nicht an die Infrastruktur eines KI-Anbieters gebunden. Die Demo eines Anbieters für die eigene Infrastruktur steht unter "AI Inference". KI-spezifische Inferenzfaktoren stehen hier und nicht unter "IT Emission Factors".
           - Organizational AI Usage Reporting: Organisationsweite Auswertung und Berichterstattung der KI-Nutzung nach Tool, Team und Modell aus Abrechnungen, Lizenzen, Anbieter-APIs oder verbundenen Tools. Einzelne Inferenzanfragen und Per-Token-Telemetrie stehen unter "AI Inference".
           - AI Coding Agents: Tools, die Energie, CO₂ oder Nutzung von Sitzungen mit KI-Coding-Agenten schätzen oder berichten.
           - AI Benchmarks & Leaderboards: Benchmarks und Ranglisten, die KI-Modelle nach Energieverbrauch, Leistung oder Effizienz vergleichen.
@@ -216,7 +216,7 @@ categories:
           Measurement, calculation, reporting and optimization of the environmental impact of AI systems.
           - AI Model Training: tools that measure or track energy and CO₂ of training runs, for example from hardware, power or temperature data.
           - AI Inference: tools that measure or estimate the impact of individual inference requests or tokens, through proxy, SDK or API telemetry, per-call instrumentation, or single-prompt measurement.
-          - AI Footprint Calculation: calculators, simulators and emission-factor datasets that estimate AI impact from inputs. These tools do not measure running systems. AI-specific inference factors belong here, not under "IT Emission Factors".
+          - AI Footprint Calculation: calculators, simulators and emission-factor datasets that estimate AI impact from inputs. These tools do not measure running systems. The calculator or dataset is not tied to one AI provider's infrastructure. A provider-branded demo of its own infrastructure belongs under "AI Inference". AI-specific inference factors belong here, not under "IT Emission Factors".
           - Organizational AI Usage Reporting: organization-wide analysis and reporting of AI usage by tool, team and model from bills, licenses, provider APIs or connected tools. Individual inference requests and per-token telemetry belong under "AI Inference".
           - AI Coding Agents: tools that estimate or report energy, CO₂ or usage of AI coding agent sessions.
           - AI Benchmarks & Leaderboards: benchmarks and leaderboards that compare AI models by energy consumption, performance or efficiency.
