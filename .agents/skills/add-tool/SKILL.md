@@ -47,7 +47,7 @@ for c in yaml.safe_load(open('data.yml'))['categories']:
 
 Match every proposed path to one in the tree. A path that exists is not a path that fits: the dump prints each subcategory's items, so compare the tool against the items already there before accepting a proposal's choice — a proposal names a category from the tool's purpose, and the entries in it may do something else. Pick the path that fits the tool **semantically best** as its primary location — that is where the `- item:` block is inserted. Every other resolved path becomes a `second_path` entry (`"Category / Subcategory"`), excluding the primary.
 
-A tool appears in **at most 2 categories in total** (primary plus its `second_path` entries). If the proposal selects more, keep the best-fitting ones and flag the rest for the user to decide.
+Keep the number of categories low, ideally 2 in total (primary plus one `second_path`). Add a path when the tool genuinely serves that subcategory's purpose, and flag marginal extras for the user to decide.
 
 **Flag** any proposed category that:
 

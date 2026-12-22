@@ -61,7 +61,7 @@ Filenames are lowercase kebab-case, initials and punctuation included (`CO2.js.s
 - Top-level categories have no badge.
 - A new subcategory needs a badge file plus one line in each list; a renamed one needs the file renamed and its line edited in both.
 
-The SVGs are shields.io's flat badge output, each with the label `Green Software Landscape` and a right section sized to its own text. Nothing in the build generates them and landscape2 does not check them, so a tree change leaves them silently stale. After any change to the subcategory names, run the badges skill (`.agents/skills/badges/SKILL.md`): `badges_sync.py --check` fails while anything is stale, `--write` fetches missing or renamed badges and rewrites the lists.
+The SVGs are shields.io's flat badge output, each with the label `Green Software Landscape` and a right section sized to its own text. Nothing in the build generates them and landscape2 does not check them, so a tree change leaves them silently stale. After any change to the subcategory names, run the badges skill (`.agents/skills/badges/SKILL.md`): `badges_sync.py --check` fails while anything is stale, `--write` fetches missing or renamed badges and rewrites the lists. The same change also updates two hand-maintained lists that nothing checks: the `categories_measurement` and `categories_optimization` dropdowns in `.github/ISSUE_TEMPLATE/propose_tool_issue_template.yml` (path plus hint, in `data.yml` order), and the category definitions in `guide.yml` (German and English sections).
 
 ## Validate before finishing any YAML change
 
