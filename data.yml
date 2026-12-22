@@ -593,7 +593,7 @@ categories:
             name: Green Coding AI
             description: This project aims to show how much asking an GPT uses in resources.
             homepage_url: https://www.green-coding.ai/
-            logo: organization/green-coding.webp
+            logo: unofficial/green-coding-ai.svg
 
           - item:
             name: EcoLogits
@@ -621,7 +621,7 @@ categories:
             description: Open-source calculator and TypeScript library estimating the CO₂, energy and water footprint of AI inference per request from model, hardware, grid region and utilization.
             homepage_url: https://github.com/berget-ai/co2-calculator
             repo_url: https://github.com/berget-ai/co2-calculator
-            logo: organization/berget-ai.svg
+            logo: unofficial/berget-co2-calculator.svg
             extra:
               documentation_url: https://github.com/berget-ai/co2-calculator/blob/main/METHODOLOGY.md
 
