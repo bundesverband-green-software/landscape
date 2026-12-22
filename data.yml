@@ -103,14 +103,12 @@ categories:
               documentation_url: https://tailpipe.ai/methodology/
 
           - item:
-            name: Greenpixie GPX
-            description: Greenpixie enriches AWS, Azure and GCP usage data with carbon, energy and water estimates at the granularity of individual cloud SKUs and, for AI, per token. It models emissions from actual usage data rather than spend-based proxies and publishes its methodology, which is aligned with the GHG Protocol and verified against ISO 14064-3.
-            homepage_url: https://greenpixie.com/
+            name: Greenpixie GPX Cloud
+            description: Greenpixie GPX Cloud enriches AWS, Azure and Google Cloud usage data with carbon, energy and water estimates at the granularity of individual cloud SKUs, including AI models run on those platforms. It models emissions from actual usage data rather than spend-based proxies and publishes a methodology aligned with the GHG Protocol and independently validated against ISO 14064-1 and ISO 14067.
+            homepage_url: https://greenpixie.com/products/gpx-cloud
             logo: greenpixie.svg
-            second_path:
-              - "Artificial Intelligence / AI Inference"
             extra:
-              documentation_url: https://greenpixie.com/docs/methodology
+              documentation_url: https://greenpixie.com/docs/methodology/cloud
 
           - item:
             name: Cloud Assess
@@ -610,6 +608,16 @@ categories:
 
       - name: AI Inference
         items:
+
+          - item:
+            name: Greenpixie GPX AI
+            description: Greenpixie GPX AI estimates carbon, energy and water per token across more than 500 AI models, covering cloud-hosted models and per-seat tools such as Microsoft 365 Copilot. It publishes its AI token methodology and a separate Copilot methodology, based on hardware benchmarking and aligned with the GHG Protocol, and reports emissions by team, tool and model.
+            homepage_url: https://greenpixie.com/products/gpx-ai
+            logo: greenpixie.svg
+            second_path:
+              - "Organizational Level / AI Usage Reporting"
+            extra:
+              documentation_url: https://greenpixie.com/docs/methodology/ai
 
           - item:
             name: Green Coding AI
