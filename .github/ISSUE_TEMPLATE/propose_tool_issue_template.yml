@@ -49,26 +49,29 @@ body:
         - Infrastructure & Cluster Level / Kubernetes
         - Infrastructure & Cluster Level / Bare-Metal & Host Level (physical hosts, hypervisors and VMs measured from the host side)
         - Infrastructure & Cluster Level / Planning & Calculation (estimators and calculators)
-        - Full-Stack Application / Monitoring & Tracing
         - Full-Stack Application / Scenario Measurement
+        - Full-Stack Application / Monitoring & Tracing
         - Desktop & Mobile / Desktop Application
         - Desktop & Mobile / Mobile Application
         - Code / Code Level Energy Measurement
         - Code / Static Code Analysis
         - Code / CI Pipeline
         - Artificial Intelligence / AI Model Training
-        - Artificial Intelligence / AI Inference (running/using a model)
+        - Artificial Intelligence / AI Inference (individual inference requests or tokens)
+        - Artificial Intelligence / AI Footprint Calculation (calculators, simulators and emission-factor datasets)
         - Artificial Intelligence / AI Coding Agents
-        - Databases / Grid Carbon Intensity API Service
-        - Databases / IT Emission Inventory
-        - Data Aggregation / Organizational Level
-        - Data Aggregation / Modeling
+        - Artificial Intelligence / AI Benchmarks & Leaderboards
+        - Artificial Intelligence / Organizational AI Usage Reporting (organization-wide AI usage by tool, team and model)
+        - Measurement Utilities / Grid Carbon Intensity API Service
+        - Measurement Utilities / IT Emission Factors
+        - Measurement Utilities / Modeling
+        - Measurement Utilities / Automation (experiment runners)
+        - Organizational Level / Company Footprint
         - Device & Process Level / Device Measurement (physical hardware power)
         - Device & Process Level / Process Metrics Exporter (per-process energy metrics)
         - Website / Website Carbon Estimation
         - Website / Website Energy Measurement
         - Website / Website Analysis
-        - Measurement Utilities / Automation (experiment runners)
 
   - type: dropdown
     id: categories_optimization

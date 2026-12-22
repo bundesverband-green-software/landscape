@@ -43,11 +43,84 @@ categories:
           Die Tools sind in mehrere Kategorien (links) sowie Unter-Kategorien (mittig) eingeteilt. Die Kategorisierung erfolgt im Wesentlichen nach dem "Was?", also welche Art von System/Software wird gemessen bzw. optimiert.
           Die Unter-Kategorien können sich dabei am Zielobjekt oder an der Methode orientieren; entscheidend ist, dass sie das Auffinden passender Tools erleichtern. So steht "Monitoring & Tracing" für die kontinuierliche Messung laufender Anwendungen und "Scenario Measurement" für die Messung eines definierten Nutzungsszenarios.
           Wenn ein Tool in mehrere Kategorien passt, wird es entsprechend mehrfach dargestellt.
-          Mittels der Filter-Funktion links oben können Kategorien gefiltert werden.
+          Mittels der Filter-Funktion links oben können Kategorien gefiltert werden. Eine Beschreibung aller Kategorien und Unter-Kategorien steht im Abschnitt "Kategorien".
 
-          In der Kategorie "Infrastructure & Cluster Level" stehen "Public Cloud" für Tools, die den Fußabdruck aus Daten des Cloud-Anbieters ableiten (Abrechnungs- und Nutzungsdaten, veröffentlichte Faktoren), und "Bare-Metal & Host Level" für Tools, die Energie direkt am physischen Host oder Hypervisor auslesen (RAPL, BMC/IPMI, Hypervisor-APIs) – das schließt VMs ein, die von der Host-Seite aus gemessen werden. "Kubernetes" umfasst die Zurechnung innerhalb des Clusters auf Basis von cgroups, eBPF oder Cluster-Metriken.
+      - subcategory: "Kategorien"
+        content: |
 
-          In der Kategorie "Code" umfasst "Code Level Energy Measurement" Tools, die die Energie von Software messen, auf die sie gerichtet werden – ein Programm, ein Test, ein Codeblock oder eine Methode –, unabhängig davon, wo die Messung sitzt: als Bibliothek im Programm, als Java-Agent oder als Profiler, der das Programm von außen startet.
+          Die folgende Übersicht beschreibt die Kategorien und Unter-Kategorien in der Landkarte. Die Einstufung orientiert sich am Ziel und, wo nötig, an der Methode: Messen, Berechnen, Berichten oder Optimieren.
+
+          **Infrastructure & Cluster Level**
+
+          Tools, die Infrastruktur, Cloud-Umgebungen, Cluster und Hosts messen, berechnen oder optimieren, einschließlich Planung und Berechnung von Infrastrukturvarianten.
+          - Public Cloud: Tools, die den Fußabdruck aus Daten des Cloud-Anbieters ableiten (Abrechnungs- und Nutzungsdaten, veröffentlichte Faktoren) oder Cloud- und KI-Nutzung auswerten.
+          - Kubernetes: Zurechnung innerhalb des Clusters auf Basis von cgroups, eBPF oder Cluster-Metriken.
+          - Bare-Metal & Host Level: Tools, die Energie direkt am physischen Host oder Hypervisor auslesen (RAPL, BMC/IPMI, Hypervisor-APIs). Das schließt VMs ein, die von der Host-Seite aus gemessen werden.
+          - Planning & Calculation: Tools, die den ökologischen Fußabdruck von Infrastruktur, Cloud-Konfigurationen oder Hardware anhand technischer Parameter und Annahmen schätzen, simulieren oder vergleichen.
+
+          **Full-Stack Application**
+
+          Messung und Analyse vollständiger Anwendungsszenarien und laufender Anwendungen.
+          - Scenario Measurement: Messung eines definierten Nutzungsszenarios einer Anwendung.
+          - Monitoring & Tracing: kontinuierliche Messung laufender Anwendungen und Nachverfolgung ihrer Auswirkungen.
+
+          **Desktop & Mobile**
+
+          Messung und Analyse von Desktop- und mobilen Anwendungen.
+          - Desktop Application: Messung und Analyse der Energie und Umweltwirkung von Desktop-Anwendungen.
+          - Mobile Application: Messung und Profilierung der Energie und Umweltwirkung mobiler Anwendungen.
+
+          **Code**
+
+          Messung, Analyse und Optimierung auf Code- und Pipeline-Ebene.
+          - Code Level Energy Measurement: Tools, die die Energie von Software messen, auf die sie gerichtet werden, also ein Programm, ein Test, ein Codeblock oder eine Methode, unabhängig davon, ob sie als Bibliothek im Programm, als Java-Agent oder als Profiler von außen arbeitet.
+          - Static Code Analysis: Analyse des Quellcodes auf Energie, Ressourcenverbrauch und Effizienz, ohne das Programm auszuführen.
+          - CI Pipeline: Messung und Auswertung von Energie und CO₂ in CI/CD-Pipelines.
+
+          **Artificial Intelligence**
+
+          Messung, Berechnung, Berichterstattung und Optimierung der Umweltwirkung von KI-Systemen.
+          - AI Model Training: Tools, die Energie und CO₂ von Trainingsläufen messen oder verfolgen, etwa über Hardware-, Leistungs- oder Temperaturdaten.
+          - AI Inference: Tools, die die Wirkung einzelner Inferenzanfragen oder Tokens messen oder schätzen, über Proxy-, SDK- oder API-Telemetrie, Instrumentierung pro Aufruf oder die Messung eines einzelnen Prompts.
+          - AI Footprint Calculation: Rechner, Simulatoren und Emissionsfaktor-Datensätze, die den Fußabdruck von KI aus Eingabewerten schätzen. Diese Tools messen keine laufenden Systeme. KI-spezifische Inferenzfaktoren stehen hier und nicht unter "IT Emission Factors".
+          - Organizational AI Usage Reporting: Organisationsweite Auswertung und Berichterstattung der KI-Nutzung nach Tool, Team und Modell aus Abrechnungen, Lizenzen, Anbieter-APIs oder verbundenen Tools. Einzelne Inferenzanfragen und Per-Token-Telemetrie stehen unter "AI Inference".
+          - AI Coding Agents: Tools, die Energie, CO₂ oder Nutzung von Sitzungen mit KI-Coding-Agenten schätzen oder berichten.
+          - AI Benchmarks & Leaderboards: Benchmarks und Ranglisten, die KI-Modelle nach Energieverbrauch, Leistung oder Effizienz vergleichen.
+
+          **Measurement Utilities**
+
+          Gemeinsame Datenquellen, Emissionsfaktoren, Modellierungsframeworks und Automatisierung für Messungen.
+          - Grid Carbon Intensity API Service: APIs und Dienste, die Kohlenstoffintensitätsdaten für Stromnetze bereitstellen.
+          - IT Emission Factors: Emissionsfaktoren-Datenbanken und APIs für allgemeine Aktivitäten, IT-Geräte und Infrastruktur. Faktoren speziell für KI-Inferenz stehen unter "AI Footprint Calculation".
+          - Modeling: Frameworks und Modelle zur Modellierung der Umweltwirkung von Software, digitalen Diensten und Szenarien.
+          - Automation: Werkzeuge, die Messläufe und Experimente automatisiert ausführen.
+
+          **Organizational Level**
+
+          Erfassung und Optimierung des ökologischen Fußabdrucks auf Organisationsebene.
+          - Company Footprint: Plattformen, die den ökologischen Fußabdruck einer Organisation über Cloud, IT-Infrastruktur, Arbeitsplätze, Anwendungen und IT-Assets erfassen, verwalten und optimieren.
+
+          **Device & Process Level**
+
+          Energie- und Leistungsmessung auf Geräte- und Prozessebene.
+          - Device Measurement: Tools, die Energie oder Leistung auf Geräte- und Hardwareebene messen.
+          - Process Metrics Exporter: Tools, die Energie- oder Leistungswerte einzelner Prozesse exportieren.
+
+          **Website**
+
+          Schätzung, Messung und Analyse der Umweltwirkung von Websites.
+          - Website Carbon Estimation: Tools, die den CO₂-Fußabdruck von Websites anhand von Seitendaten, Anfragen oder Lastmodellen schätzen.
+          - Website Energy Measurement: Tools, die den Energieverbrauch von Websites oder Browsern messen.
+          - Website Analysis: Werkzeuge zur Analyse von Website-Performance, Ladeverhalten und Umweltwirkung.
+
+          **Optimization**
+
+          Tools, die Ressourcenverbrauch, Energie oder CO₂ durch Optimierung reduzieren.
+          - Cloud Infrastructure: Tools zur Optimierung von Kosten, Ressourcen und CO₂ in Cloud-Infrastrukturen.
+          - Application Profiling & Tuning: Profiling und Abstimmung von Anwendungen auf Leistung und Energieverbrauch.
+          - Kubernetes: Tools zur Optimierung von Ressourcenverbrauch und CO₂ in Kubernetes-Clustern.
+          - Carbon Awareness: Tools, die Lasten abhängig von der Kohlenstoffintensität des Stromnetzes, der Zeit oder der Region verschieben oder planen.
+          - Artificial Intelligence: Tools zur Optimierung von Energie und CO₂ von KI-Workloads.
 
       - subcategory: "Kennzeichnung 'In Active Use by BvGS Members'"
         content: |
@@ -104,11 +177,84 @@ categories:
           The tools are divided into several categories (left) and sub-categories (center). The categorization was essentially based on "What?"", i.e. what type of system/software is being measured or optimized.
           Sub-categories can be oriented towards the target object or towards the method; what matters is that they make it easier to find suitable tools. For example, "Monitoring & Tracing" covers continuous measurement of running applications, while "Scenario Measurement" covers measurement of a defined usage scenario.
           If a tool fits into several categories, it is displayed several times.
-          Categories can be filtered using the filter function at the top left.
+          Categories can be filtered using the filter function at the top left. A description of every category and subcategory is in the "Categories" section.
 
-          In the "Infrastructure & Cluster Level" category, "Public Cloud" covers tools that derive the footprint from data provided by the cloud provider (billing and usage data, published factors), while "Bare-Metal & Host Level" covers tools that read energy directly from the physical host or hypervisor (RAPL, BMC/IPMI, hypervisor APIs) – this includes VMs measured from the host side. "Kubernetes" covers attribution inside the cluster based on cgroups, eBPF or cluster metrics.
+      - subcategory: "Categories"
+        content: |
 
-          In the "Code" category, "Code Level Energy Measurement" covers tools that measure the energy of software you point them at – a program, a test, a code block or a method – regardless of where the meter sits: a library inside the program, a Java agent, or a profiler that starts the program from outside.
+          The following overview describes the categories and subcategories in the landscape. Classification follows purpose and, where needed, method: measuring, calculating, reporting or optimizing.
+
+          **Infrastructure & Cluster Level**
+
+          Tools that measure, calculate or optimize infrastructure, cloud environments, clusters and hosts, including planning and calculation of infrastructure options.
+          - Public Cloud: tools that derive the footprint from cloud provider data (billing and usage data, published factors) or evaluate cloud and AI usage.
+          - Kubernetes: attribution inside the cluster based on cgroups, eBPF or cluster metrics.
+          - Bare-Metal & Host Level: tools that read energy directly from the physical host or hypervisor (RAPL, BMC/IPMI, hypervisor APIs). This includes VMs measured from the host side.
+          - Planning & Calculation: tools that estimate, simulate or compare the environmental impact of infrastructure, cloud configurations or hardware from technical parameters and assumptions.
+
+          **Full-Stack Application**
+
+          Measurement and analysis of complete application scenarios and running applications.
+          - Scenario Measurement: measurement of a defined usage scenario of an application.
+          - Monitoring & Tracing: continuous measurement of running applications and tracing of their impact.
+
+          **Desktop & Mobile**
+
+          Measurement and analysis of desktop and mobile applications.
+          - Desktop Application: measurement and analysis of energy use and environmental impact of desktop applications.
+          - Mobile Application: measurement and profiling of energy use and environmental impact of mobile applications.
+
+          **Code**
+
+          Measurement, analysis and optimization at code and pipeline level.
+          - Code Level Energy Measurement: tools that measure the energy of software you point them at, such as a program, a test, a code block or a method, regardless of where the meter sits: a library inside the program, a Java agent, or a profiler that starts the program from outside.
+          - Static Code Analysis: analysis of source code for energy, resource use and efficiency without running the program.
+          - CI Pipeline: measurement and analysis of energy and CO₂ in CI/CD pipelines.
+
+          **Artificial Intelligence**
+
+          Measurement, calculation, reporting and optimization of the environmental impact of AI systems.
+          - AI Model Training: tools that measure or track energy and CO₂ of training runs, for example from hardware, power or temperature data.
+          - AI Inference: tools that measure or estimate the impact of individual inference requests or tokens, through proxy, SDK or API telemetry, per-call instrumentation, or single-prompt measurement.
+          - AI Footprint Calculation: calculators, simulators and emission-factor datasets that estimate AI impact from inputs. These tools do not measure running systems. AI-specific inference factors belong here, not under "IT Emission Factors".
+          - Organizational AI Usage Reporting: organization-wide analysis and reporting of AI usage by tool, team and model from bills, licenses, provider APIs or connected tools. Individual inference requests and per-token telemetry belong under "AI Inference".
+          - AI Coding Agents: tools that estimate or report energy, CO₂ or usage of AI coding agent sessions.
+          - AI Benchmarks & Leaderboards: benchmarks and leaderboards that compare AI models by energy consumption, performance or efficiency.
+
+          **Measurement Utilities**
+
+          Shared data sources, emission factors, modeling frameworks and automation for measurements.
+          - Grid Carbon Intensity API Service: APIs and services that provide grid carbon intensity data.
+          - IT Emission Factors: emission factor databases and APIs for general activities, IT equipment and infrastructure. Factors specific to AI inference belong under "AI Footprint Calculation".
+          - Modeling: frameworks and models for modeling the environmental impact of software, digital services and scenarios.
+          - Automation: tools that run measurement runs and experiments automatically.
+
+          **Organizational Level**
+
+          Collecting and optimizing an organization's environmental footprint.
+          - Company Footprint: platforms that collect, manage and optimize an organization's environmental footprint across cloud, IT infrastructure, workplaces, applications and IT assets.
+
+          **Device & Process Level**
+
+          Energy and power measurement at device and process level.
+          - Device Measurement: tools that measure energy or power at device and hardware level.
+          - Process Metrics Exporter: tools that export energy or power values for individual processes.
+
+          **Website**
+
+          Estimation, measurement and analysis of website environmental impact.
+          - Website Carbon Estimation: tools that estimate the carbon footprint of websites from page data, requests or load models.
+          - Website Energy Measurement: tools that measure the energy consumption of websites or browsers.
+          - Website Analysis: tools for analyzing website performance, loading behavior and environmental impact.
+
+          **Optimization**
+
+          Tools that reduce resource use, energy or CO₂ through optimization.
+          - Cloud Infrastructure: tools for optimizing cost, resources and CO₂ in cloud infrastructures.
+          - Application Profiling & Tuning: profiling and tuning of applications for performance and energy use.
+          - Kubernetes: tools for optimizing resource use and CO₂ in Kubernetes clusters.
+          - Carbon Awareness: tools that shift or schedule workloads based on grid carbon intensity, time or region.
+          - Artificial Intelligence: tools for optimizing energy and CO₂ of AI workloads.
 
       - subcategory: "Label 'In Active Use by BvGS Members'"
         content: |
