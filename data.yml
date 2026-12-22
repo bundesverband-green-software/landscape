@@ -598,9 +598,11 @@ categories:
           - item:
             name: EcoLogits
             description: EcoLogits tracks the energy consumption and environmental impacts of using generative AI models through APIs.
-            homepage_url: https://huggingface.co/spaces/genai-impact/ecologits-calculator
+            homepage_url: https://calculator.ecologits.ai/
             repo_url: https://github.com/mlco2/ecologits
             logo: ecologits.png
+            second_path:
+              - "Artificial Intelligence / AI Footprint Calculation"
             extra:
               documentation_url: https://ecologits.ai/
 
@@ -613,6 +615,15 @@ categories:
             license: "SOMA AI Emission Factors Data Licence 1.0 (Non-Commercial)"
             extra:
               documentation_url: https://somaai.earth/ai-footprint/methodology
+
+          - item:
+            name: Berget CO2 Calculator
+            description: Open-source calculator and TypeScript library estimating the CO₂, energy and water footprint of AI inference per request from model, hardware, grid region and utilization.
+            homepage_url: https://github.com/berget-ai/co2-calculator
+            repo_url: https://github.com/berget-ai/co2-calculator
+            logo: organization/berget-ai.svg
+            extra:
+              documentation_url: https://github.com/berget-ai/co2-calculator/blob/main/METHODOLOGY.md
 
       - name: AI Footprint Calculation
         items:
